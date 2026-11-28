@@ -6,7 +6,9 @@ Safety Gate is the EU rapid alert system for dangerous non-food products. Its we
 
 ## Status
 
-Pieces 1 to 3 of the plan: download, parse, normalize, a static website in `site/` and a monthly history (104 weeks, from November 2024).
+Download, parse, normalize, a static website in `site/` and a monthly history (104 weeks, from November 2024). A GitHub Actions workflow (`.github/workflows/weekly.yml`) runs every Saturday: it restores the cached XML reports, fetches the new week, rebuilds, commits `data/out` and `site/data` and publishes `site/` to GitHub Pages.
+
+Contributions: see `ISSUES.md` for small, self-contained tasks.
 
 ```
 python3 run.py            # downloads the last 104 weekly reports (cached in data/raw/) and builds site/
