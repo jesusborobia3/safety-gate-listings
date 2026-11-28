@@ -13,7 +13,7 @@
 <nav><a href="./">Search</a> · <a href="ranking.html" aria-current="page">Alerts by platform</a> · <a href="{{REPO}}">Code</a></nav>
 </header>
 <main>
-<p>Alerts notified from {{DATE_FROM}} to {{DATE_TO}} that name an online platform in the <code>onlineTrader</code> field. {{WITH_LISTING}} of {{TOTAL}} alerts name one. An alert that names two platforms counts once for each.</p>
+<p>Alerts notified from {{DATE_FROM}} to {{DATE_TO}} that name an online platform. {{WITH_LISTING}} of {{TOTAL}} alerts name one. An alert that names two platforms counts once for each.</p>
 <p class="warn">This counts where national authorities looked and what they reported. It does not say that one platform sells more dangerous products than another: bigger platforms get more checks, and some authorities run campaigns on one marketplace at a time.</p>
 <div class="scroll">
 <table>
@@ -23,10 +23,15 @@
 </tbody>
 </table>
 </div>
+<h2>Per month</h2>
+<p>Alerts per month that name each platform. The month is the publication date of the alert; the first and the last month are partial.</p>
+{{MONTHLY_SVG}}
+<details><summary>Table</summary><div class="scroll">{{MONTHLY_TABLE}}</div></details>
 <section class="notes">
 <h2>Method</h2>
 <ul>
 <li>Source: the weekly XML reports of <a href="{{SOURCE}}">Safety Gate</a>. The <code>onlineTrader</code> field is parsed segment by segment; platforms that come under "Other" (Temu, Shein, Bol.com, TikTok Shop…) are recognised by name or domain.</li>
+<li>Until May 2026 the <code>onlineTrader</code> field came empty and the platform was only written in the description ("Product sold online, in particular via Amazon (ASIN: …)"). For those alerts ({{FROM_DESCRIPTION}} of {{WITH_LISTING}}) the sentence is parsed instead. Alerts that say "sold online" without naming a shop are not counted.</li>
 <li>"With listing ID": the alert gives at least one ID for that platform (ASIN, AliExpress item, eBay item…).</li>
 <li>"Listing removed": the measures include "Removal of this product listing by the online marketplace".</li>
 <li>"Own web shops" groups alerts that name a shop's own website rather than a marketplace.</li>

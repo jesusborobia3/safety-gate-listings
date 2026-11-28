@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 import xml.etree.ElementTree as ET
 
-from .marketplace import parse_online_trader
+from .marketplace import parse_online_trader, parse_sold_online
 
 _MEASURE_RE = re.compile(
     r"Category of measure\(s\):\s*(.*?)(?=Date of entry into force|Type of economic operator|$)",
@@ -83,7 +83,8 @@ def parse_report(xml_bytes: bytes) -> dict:
             "measures": parse_measures(_t(n, "measures")),
             "country": _t(n, "notifyingCountry"),
             "origin": _t(n, "countryOfOrigin"),
-            "listings": parse_online_trader(_t(n, "onlineTrader")),
+            "listings": (parse_online_trader(_t(n, "onlineTrader"))
+                         or parse_sold_online(_t(n, "description"))),
             # Las fotos no se copian (pueden ser de terceros): solo se cuenta.
             "has_pictures": n.find("pictures/picture") is not None,
         })

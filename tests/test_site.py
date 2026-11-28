@@ -34,7 +34,8 @@ class TestSiteData(unittest.TestCase):
         d = site_data([a])
         self.assertEqual(d["keys"], {"04250525376548": ["1"], "b0abcdef12": ["1"]})
         self.assertEqual(d["alerts"]["1"]["me"], ["listing removed"])
-        self.assertEqual(len(d["alerts"]["1"]["dg"]), 400)
+        self.assertLessEqual(len(d["alerts"]["1"]["dg"]), 161)
+        self.assertTrue(d["alerts"]["1"]["dg"].endswith("…"))
 
     def test_alert_without_listing_is_searchable_by_barcode(self):
         d = site_data([alert(barcodes=["96385074"])])

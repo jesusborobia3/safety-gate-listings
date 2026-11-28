@@ -6,10 +6,10 @@ Safety Gate is the EU rapid alert system for dangerous non-food products. Its we
 
 ## Status
 
-Pieces 1 and 2 of the plan: download, parse, normalize, and a static website in `site/`.
+Pieces 1 to 3 of the plan: download, parse, normalize, a static website in `site/` and a monthly history (104 weeks, from November 2024).
 
 ```
-python3 run.py            # downloads the last 26 weekly reports (cached in data/raw/) and builds site/
+python3 run.py            # downloads the last 104 weekly reports (cached in data/raw/) and builds site/
 python3 run.py --no-fetch # rebuilds from the cache
 python3 -m unittest discover -s tests -t .   # Python tests (also runs the Node tests if node is installed)
 node --test tests/search.test.js             # search logic only
@@ -20,12 +20,14 @@ Outputs in `data/out/`:
 
 - `alerts.json`: alerts that mention a marketplace, with platform, listing IDs, barcodes (EAN/UPC), risk and measures.
 - `index.json`: search keys (`amazon:b0…`, `aliexpress:1005…`, `ean:843…`) mapped to alert IDs.
-- `stats.json`: alerts notified per platform.
+- `stats.json`: alerts notified per platform and per month.
+
+Until May 2026 the `onlineTrader` field came empty and the platform was only named in the description ("Product sold online, in particular via Amazon (ASIN: …)"). For those alerts the sentence is parsed instead (`parse_sold_online` in `sgl/marketplace.py`); the listing is marked `"source": "description"`.
 
 The website (`site/`):
 
-- `index.html`: paste a marketplace URL, a listing ID or a barcode. The ID is extracted from the URL in the browser (Amazon, AliExpress, eBay, Temu, Shein, Etsy, Allegro, Bol.com) and looked up in `data/search.json` (all alerts, ~240 KB gzipped). Barcodes are compared as GTIN-14, so EAN-8, UPC-A and EAN-13 all match. If no ID matches, it falls back to words in brand, name and model.
-- `ranking.html`: alerts per platform with the share that give a listing ID, serious risk and listing removed, plus the method.
+- `index.html`: paste a marketplace URL, a listing ID or a barcode. The ID is extracted from the URL in the browser (Amazon, AliExpress, eBay, Temu, Shein, Etsy, Allegro, Bol.com) and looked up in `data/search.json` (all alerts, ~800 KB gzipped; the danger text is cut to 160 characters and the official URL is rebuilt from the alert ID). Barcodes are compared as GTIN-14, so EAN-8, UPC-A and EAN-13 all match. If no ID matches, it falls back to words in brand, name and model.
+- `ranking.html`: alerts per platform with the share that give a listing ID, serious risk and listing removed, a monthly chart (inline SVG, no JavaScript) and table, plus the method.
 
 No dependencies, Python 3.10+. Node 18+ only for the JS tests.
 

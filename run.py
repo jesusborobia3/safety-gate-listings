@@ -1,4 +1,4 @@
-"""Uso: python3 run.py [--no-fetch] [--weeks 26]"""
+"""Uso: python3 run.py [--no-fetch] [--weeks 104]"""
 import argparse
 import pathlib
 
@@ -10,7 +10,7 @@ ROOT = pathlib.Path(__file__).parent
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-fetch", action="store_true", help="usa solo la caché data/raw")
-    ap.add_argument("--weeks", type=int, default=26)
+    ap.add_argument("--weeks", type=int, default=104)
     args = ap.parse_args()
     raw = ROOT / "data" / "raw"
     if args.no_fetch:

@@ -76,8 +76,35 @@ def build(paths, out_dir: pathlib.Path, site_dir: pathlib.Path | None = None) ->
         "date_from": min((a["date"] for a in alerts if a["date"]), default=None),
         "date_to": max((a["date"] for a in alerts if a["date"]), default=None),
         "platforms": platform_stats(with_listing),
+        "monthly": monthly_stats(with_listing),
+        "from_description": sum(1 for a in with_listing
+                                if any(l.get("source") == "description" for l in a["listings"])),
     }
     (out_dir / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1))
     if site_dir is not None:
         site.render(alerts, stats, site_dir)
     return stats
+
+
+def monthly_stats(alerts: list[dict], top: int = 6) -> dict:
+    """Alertas con marketplace por mes y plataforma (las `top` mayores y el resto).
+
+    Una alerta que nombra dos plataformas cuenta una vez en cada una, y una
+    vez en `total`. Las tiendas propias ("Other") no entran como plataforma.
+    """
+    months = sorted({a["date"][:7] for a in alerts if a.get("date") and a["listings"]})
+    per: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    total: collections.Counter = collections.Counter()
+    for a in alerts:
+        if not a.get("date") or not a["listings"]:
+            continue
+        m = a["date"][:7]
+        total[m] += 1
+        for p in {l["platform"] for l in a["listings"]}:
+            per[p][m] += 1
+    ranked = sorted((p for p in per if p != "Other"), key=lambda p: (-sum(per[p].values()), p))
+    series = {p: [per[p][m] for m in months] for p in ranked[:top]}
+    rest = ranked[top:]
+    series["Other marketplaces"] = [sum(per[p][m] for p in rest) for m in months]
+    series["Own web shops"] = [per["Other"][m] for m in months]
+    return {"months": months, "total": [total[m] for m in months], "series": series}

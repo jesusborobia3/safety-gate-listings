@@ -21,7 +21,7 @@ def get(url: str, timeout: int = 60) -> bytes:
         return r.read()
 
 
-def fetch_all(raw_dir: pathlib.Path, weeks: int = 26, refresh_recent: int = 2,
+def fetch_all(raw_dir: pathlib.Path, weeks: int = 104, refresh_recent: int = 2,
               pause: float = 1.0, getter=get) -> list[pathlib.Path]:
     raw_dir.mkdir(parents=True, exist_ok=True)
     reports = parse_report_list(getter(LIST_URL))

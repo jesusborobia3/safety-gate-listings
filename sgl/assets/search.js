@@ -16,6 +16,8 @@
     /\/p\/[^\/]+\/(\d{12,})/              // Bol.com
   ];
 
+  var ALERT_URL = "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/";
+
   function gtin14(s) {
     var d = String(s).replace(/\D/g, "");
     if ([8, 12, 13, 14].indexOf(d.length) === -1) return null;
@@ -102,7 +104,7 @@
     var c = el("article", "alert");
     var h = el("h3");
     var link = el("a", null, (a.pr || "Product") + (a.b ? " · " + a.b : ""));
-    link.href = a.u; link.rel = "noopener"; link.target = "_blank";
+    link.href = a.u || ALERT_URL + id; link.rel = "noopener"; link.target = "_blank";
     h.appendChild(link);
     c.appendChild(h);
     if (a.n) c.appendChild(el("p", "name", a.n + (a.m ? " (model " + a.m + ")" : "")));

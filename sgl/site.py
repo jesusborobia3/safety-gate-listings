@@ -30,6 +30,17 @@ def gtin14(code: str) -> str | None:
     return None
 
 
+ALERT_URL = "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/"
+
+
+def short_text(text: str | None, limit: int) -> str:
+    """Recorta en un espacio y añade «…»; el texto completo está en la alerta oficial."""
+    t = " ".join((text or "").split())
+    if len(t) <= limit:
+        return t
+    return t[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def site_data(alerts: list[dict], date_from=None, date_to=None) -> dict:
     """Datos compactos para el buscador del navegador.
 
@@ -43,14 +54,18 @@ def site_data(alerts: list[dict], date_from=None, date_to=None) -> dict:
         aid = a["id"] or a["case"]
         listings = [{"p": l["platform"], "ids": l["listing_ids"], "shop": l["shop"]}
                     for l in a["listings"] if l["platform"] != ")"]
-        out_alerts[aid] = {
-            "d": a["date"], "u": a["url"], "c": a["category"], "pr": a["product"],
+        rec = {
+            "d": a["date"], "c": a["category"], "pr": a["product"],
             "b": a["brand"], "n": a["name"], "m": a["model"],
             "r": a["risk_type"], "rl": a["risk_level"],
-            "dg": (a["danger"] or "")[:400],
+            "dg": short_text(a["danger"], 160),
             "me": [SHORT_MEASURES.get(m, m) for m in a["measures"]],
             "co": a["country"], "l": listings, "e": a["barcodes"],
         }
+        # La URL oficial se rehace en el navegador a partir del ID numérico.
+        if not (a["id"] and a["url"] == ALERT_URL + a["id"]):
+            rec["u"] = a["url"]
+        out_alerts[aid] = rec
         for l in a["listings"]:
             for lid in l["listing_ids"]:
                 keys.setdefault(lid.lower(), set()).add(aid)
@@ -84,6 +99,53 @@ def ranking_rows(stats: dict) -> str:
     return "\n".join(rows)
 
 
+COLOURS = ["#0b5cad", "#d9480f", "#2b8a3e", "#862e9c", "#c2255c", "#1098ad", "#868e96"]
+
+
+def monthly_svg(monthly: dict, width: int = 760, height: int = 300) -> str:
+    """Gráfica de líneas por plataforma, sin JavaScript ni dependencias."""
+    months = monthly["months"]
+    series = {k: v for k, v in monthly["series"].items() if k != "Own web shops"}
+    if not months or not series:
+        return ""
+    left, right, top, bottom = 40, 150, 10, 40
+    w, h = width - left - right, height - top - bottom
+    ymax = max(max(v) for v in series.values()) or 1
+    step = 10 ** max(0, len(str(ymax)) - 1)
+    ymax = ((ymax + step - 1) // step) * step
+    def x(i): return left + (w * i / max(1, len(months) - 1))
+    def y(v): return top + h - h * v / ymax
+    out = [f'<svg viewBox="0 0 {width} {height}" role="img" class="chart" '
+           f'aria-label="Safety Gate alerts per month and platform">']
+    for t in range(0, ymax + 1, max(1, ymax // 4)):
+        out.append(f'<line x1="{left}" x2="{left + w}" y1="{y(t):.1f}" y2="{y(t):.1f}" class="grid"/>'
+                   f'<text x="{left - 6}" y="{y(t) + 4:.1f}" text-anchor="end">{t}</text>')
+    for i, m in enumerate(months):
+        if i % 3 == 0 or i == len(months) - 1:
+            out.append(f'<text x="{x(i):.1f}" y="{top + h + 18}" text-anchor="middle">{m}</text>')
+    for n, (name, vals) in enumerate(series.items()):
+        c = COLOURS[n % len(COLOURS)]
+        pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vals))
+        out.append(f'<polyline points="{pts}" fill="none" stroke="{c}" stroke-width="2">'
+                   f'<title>{html.escape(name)}</title></polyline>')
+        ly = top + 14 + n * 18
+        out.append(f'<rect x="{left + w + 12}" y="{ly - 9}" width="10" height="10" fill="{c}"/>'
+                   f'<text x="{left + w + 26}" y="{ly}">{html.escape(name)}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def monthly_table(monthly: dict) -> str:
+    names = list(monthly["series"])
+    head = "".join(f"<th>{html.escape(n)}</th>" for n in names)
+    rows = []
+    for i, m in reversed(list(enumerate(monthly["months"]))):
+        cells = "".join(f"<td class=n>{monthly['series'][n][i]}</td>" for n in names)
+        rows.append(f"<tr><td>{m}</td><td class=n>{monthly['total'][i]}</td>{cells}</tr>")
+    return (f"<table><thead><tr><th>Month</th><th>Alerts</th>{head}</tr></thead>"
+            f"<tbody>{''.join(rows)}</tbody></table>")
+
+
 def render(alerts: list[dict], stats: dict, site_dir: pathlib.Path) -> None:
     site_dir.mkdir(parents=True, exist_ok=True)
     (site_dir / "data").mkdir(exist_ok=True)
@@ -100,6 +162,9 @@ def render(alerts: list[dict], stats: dict, site_dir: pathlib.Path) -> None:
         "{{WITH_ID}}": str(stats["alerts_with_listing_id"]),
         "{{WITH_EAN}}": str(stats["alerts_with_ean"]),
         "{{RANKING_ROWS}}": ranking_rows(stats),
+        "{{MONTHLY_SVG}}": monthly_svg(stats.get("monthly") or {"months": [], "series": {}}),
+        "{{MONTHLY_TABLE}}": monthly_table(stats["monthly"]) if stats.get("monthly") else "",
+        "{{FROM_DESCRIPTION}}": str(stats.get("from_description", 0)),
         "{{SOURCE}}": SOURCE, "{{LICENCE}}": LICENCE, "{{REPO}}": REPO,
     }
     for page in ("index.html", "ranking.html"):

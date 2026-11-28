@@ -14,6 +14,8 @@ import re
 # primera palabra clave que aparezca en el texto.
 PLATFORMS = [
     ("aliexpress", "AliExpress"),
+    ("aliexpess", "AliExpress"),  # errata en el origen
+    ("alibaba", "Alibaba"),
     ("amazon", "Amazon"),
     ("ebay", "eBay"),
     ("temu", "Temu"),
@@ -41,6 +43,14 @@ PLATFORMS = [
     ("manomano", "ManoMano"),
     ("rakuten", "Rakuten"),
     ("fnac", "Fnac"),
+    ("onbuy", "OnBuy"),
+    ("zalando", "Zalando"),
+    ("mediamarkt", "MediaMarkt"),
+    ("decathlon", "Decathlon"),
+    ("bigbuy", "BigBuy"),
+    ("big buy", "BigBuy"),
+    ("dhgate", "DHgate"),
+    ("facebook", "Facebook Marketplace"),
 ]
 
 _ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{5,}")
@@ -171,4 +181,78 @@ def parse_online_trader(raw: str) -> list[dict]:
             "shop": shop,
             "raw": f"{name}({content})",
         })
+    return listings
+
+
+# --- Reserva: la descripción ------------------------------------------------
+# Antes de mayo de 2026 el campo `onlineTrader` llega vacío y el dato está en
+# la descripción: "Product sold online, in particular via Amazon (ASIN: B0…)
+# and eBay." Se recorta esa frase y se trocea en tiendas.
+
+_SOLD_RE = re.compile(r"\bsol[de](?: online)?\b[, ]*(?:in particular )?vi[ae]\s+(.+)", re.I | re.S)
+# Fin de la frase: punto seguido de espacio y mayúscula, o final del texto.
+_END_RE = re.compile(r"\.\s+(?=[A-Z])|\.\s*$|\]\]")
+_LABEL_RE = re.compile(
+    r"\b(?:unique\s+)?(?:product\s+)?(?:identifier|identification(?:\s+number)?|"
+    r"number|ASIN|item(?:\s+number)?|ID)\s*:?\s*", re.I)
+
+
+def _split_top(text: str) -> list[str]:
+    """Corta por ',', ';' y ' and ' fuera de paréntesis."""
+    parts, depth, cur, i = [], 0, "", 0
+    while i < len(text):
+        c = text[i]
+        if c == "(":
+            depth += 1
+        elif c == ")":
+            depth = max(0, depth - 1)
+        if depth == 0 and (c in ",;" or text[i:i + 5].lower() == " and "):
+            parts.append(cur)
+            cur = ""
+            i += 1 if c in ",;" else 5
+            continue
+        cur += c
+        i += 1
+    parts.append(cur)
+    out = []
+    for p in parts:
+        p = re.sub(r"^\s*(?:and\s+)?(?:via\s+|on\s+)?", "", p, flags=re.I).strip(" .")
+        if p:
+            out.append(p)
+    return out
+
+
+def parse_sold_online(description: str) -> list[dict]:
+    m = _SOLD_RE.search(description or "")
+    if not m:
+        return []
+    online = "online" in m.group(0)[:20].lower()
+    tail = m.group(1)
+    end = _END_RE.search(tail)
+    if end:
+        tail = tail[:end.start()]
+    listings = []
+    for seg in _split_top(tail[:400]):
+        name, _, inner = seg.partition("(")
+        inner = inner.rsplit(")", 1)[0] if inner else ""
+        name = name.strip()
+        plat = platform_of(name) or platform_of(inner if not name else "")
+        shop = None
+        if not plat and not online:
+            continue  # "sold via Lidl": puede ser una tienda física
+        if not plat:
+            dom = shop_domain(name)
+            if not dom:
+                # Nombre de tienda sin dominio ("Wilko", "Auchan"): vale si es corto.
+                if not name or len(name) > 40 or re.search(r"\b(?:several|various|websites?)\b", name, re.I):
+                    continue
+                dom = name
+            plat, shop = "Other", dom
+        ids = extract_ids(_LABEL_RE.sub(" ", inner)) if inner else []
+        if plat == "Amazon":
+            ids = [x.upper() for x in ids if re.fullmatch(r"[A-Za-z0-9]{10}", x)]
+        elif plat == "AliExpress":
+            ids = _dedupe([x.split("-")[0] for x in ids])
+        listings.append({"platform": plat, "listing_ids": ids, "shop": shop,
+                         "raw": seg, "source": "description"})
     return listings

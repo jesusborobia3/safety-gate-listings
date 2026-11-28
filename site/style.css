@@ -22,3 +22,6 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; }
 th, td { border-bottom: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
 td.n { text-align: right; white-space: nowrap; }
 footer { margin-top: 2rem; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
+.chart { width: 100%; height: auto; font-size: 11px; fill: var(--muted); }
+.chart .grid { stroke: var(--line); }
+details { margin: .5rem 0 1rem; }
