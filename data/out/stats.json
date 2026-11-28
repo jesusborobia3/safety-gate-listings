@@ -1,0 +1,450 @@
+{
+ "alerts_total": 1929,
+ "alerts_with_listing": 786,
+ "alerts_with_listing_id": 366,
+ "alerts_with_ean": 985,
+ "date_from": "2026-05-27",
+ "date_to": "2026-11-26",
+ "platforms": [
+  {
+   "platform": "Amazon",
+   "alerts": 266,
+   "with_id": 171,
+   "serious": 254,
+   "removed": 172,
+   "top_categories": [
+    [
+     "Toys",
+     85
+    ],
+    [
+     "Electrical appliances and equipment",
+     51
+    ],
+    [
+     "Protective equipment",
+     34
+    ]
+   ]
+  },
+  {
+   "platform": "Other",
+   "alerts": 225,
+   "with_id": 3,
+   "serious": 213,
+   "removed": 25,
+   "top_categories": [
+    [
+     "Toys",
+     48
+    ],
+    [
+     "Electrical appliances and equipment",
+     45
+    ],
+    [
+     "Cosmetics",
+     24
+    ]
+   ]
+  },
+  {
+   "platform": "AliExpress",
+   "alerts": 112,
+   "with_id": 73,
+   "serious": 111,
+   "removed": 94,
+   "top_categories": [
+    [
+     "Electrical appliances and equipment",
+     41
+    ],
+    [
+     "Toys",
+     34
+    ],
+    [
+     "Chemical products",
+     9
+    ]
+   ]
+  },
+  {
+   "platform": "Shein",
+   "alerts": 69,
+   "with_id": 38,
+   "serious": 67,
+   "removed": 35,
+   "top_categories": [
+    [
+     "Toys",
+     26
+    ],
+    [
+     "Electrical appliances and equipment",
+     19
+    ],
+    [
+     "Jewellery",
+     13
+    ]
+   ]
+  },
+  {
+   "platform": "Temu",
+   "alerts": 44,
+   "with_id": 18,
+   "serious": 44,
+   "removed": 27,
+   "top_categories": [
+    [
+     "Toys",
+     29
+    ],
+    [
+     "Electrical appliances and equipment",
+     9
+    ],
+    [
+     "Cosmetics",
+     2
+    ]
+   ]
+  },
+  {
+   "platform": "eBay",
+   "alerts": 38,
+   "with_id": 25,
+   "serious": 37,
+   "removed": 26,
+   "top_categories": [
+    [
+     "Toys",
+     18
+    ],
+    [
+     "Electrical appliances and equipment",
+     12
+    ],
+    [
+     "Machinery",
+     3
+    ]
+   ]
+  },
+  {
+   "platform": "Wish",
+   "alerts": 29,
+   "with_id": 21,
+   "serious": 29,
+   "removed": 22,
+   "top_categories": [
+    [
+     "Electrical appliances and equipment",
+     17
+    ],
+    [
+     "Childcare articles and children's equipment",
+     4
+    ],
+    [
+     "Toys",
+     4
+    ]
+   ]
+  },
+  {
+   "platform": "TikTok Shop",
+   "alerts": 18,
+   "with_id": 0,
+   "serious": 18,
+   "removed": 17,
+   "top_categories": [
+    [
+     "Toys",
+     10
+    ],
+    [
+     "Childcare articles and children's equipment",
+     4
+    ],
+    [
+     "Electrical appliances and equipment",
+     3
+    ]
+   ]
+  },
+  {
+   "platform": "Allegro",
+   "alerts": 13,
+   "with_id": 10,
+   "serious": 13,
+   "removed": 12,
+   "top_categories": [
+    [
+     "Machinery",
+     9
+    ],
+    [
+     "Toys",
+     3
+    ],
+    [
+     "Clothing, textiles and fashion items",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Bol.com",
+   "alerts": 11,
+   "with_id": 1,
+   "serious": 11,
+   "removed": 0,
+   "top_categories": [
+    [
+     "Toys",
+     8
+    ],
+    [
+     "Lighting equipment",
+     2
+    ],
+    [
+     "Childcare articles and children's equipment",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Etsy",
+   "alerts": 10,
+   "with_id": 0,
+   "serious": 10,
+   "removed": 10,
+   "top_categories": [
+    [
+     "Lighters",
+     10
+    ]
+   ]
+  },
+  {
+   "platform": "Fruugo",
+   "alerts": 9,
+   "with_id": 5,
+   "serious": 9,
+   "removed": 5,
+   "top_categories": [
+    [
+     "Hobby/sports equipment",
+     5
+    ],
+    [
+     "Childcare articles and children's equipment",
+     2
+    ],
+    [
+     "Electrical appliances and equipment",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Fyndiq",
+   "alerts": 8,
+   "with_id": 0,
+   "serious": 8,
+   "removed": 0,
+   "top_categories": [
+    [
+     "Clothing, textiles and fashion items",
+     4
+    ],
+    [
+     "Jewellery",
+     3
+    ],
+    [
+     "Electrical appliances and equipment",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Kaufland",
+   "alerts": 7,
+   "with_id": 0,
+   "serious": 7,
+   "removed": 5,
+   "top_categories": [
+    [
+     "Machinery",
+     3
+    ],
+    [
+     "Hobby/sports equipment",
+     2
+    ],
+    [
+     "Childcare articles and children's equipment",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "ManoMano",
+   "alerts": 6,
+   "with_id": 3,
+   "serious": 6,
+   "removed": 4,
+   "top_categories": [
+    [
+     "Other - Guardrail",
+     4
+    ],
+    [
+     "Childcare articles and children's equipment",
+     2
+    ]
+   ]
+  },
+  {
+   "platform": "Cdiscount",
+   "alerts": 6,
+   "with_id": 3,
+   "serious": 4,
+   "removed": 5,
+   "top_categories": [
+    [
+     "Toys",
+     4
+    ],
+    [
+     "Cosmetics",
+     1
+    ],
+    [
+     "Protective equipment",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Otto",
+   "alerts": 4,
+   "with_id": 0,
+   "serious": 4,
+   "removed": 2,
+   "top_categories": [
+    [
+     "Childcare articles and children's equipment",
+     3
+    ],
+    [
+     "Toys",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "CDON",
+   "alerts": 3,
+   "with_id": 0,
+   "serious": 3,
+   "removed": 1,
+   "top_categories": [
+    [
+     "Toys",
+     3
+    ]
+   ]
+  },
+  {
+   "platform": "Fnac",
+   "alerts": 3,
+   "with_id": 1,
+   "serious": 3,
+   "removed": 2,
+   "top_categories": [
+    [
+     "Toys",
+     2
+    ],
+    [
+     "Machinery",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Rakuten",
+   "alerts": 2,
+   "with_id": 0,
+   "serious": 2,
+   "removed": 2,
+   "top_categories": [
+    [
+     "Toys",
+     2
+    ]
+   ]
+  },
+  {
+   "platform": "Skroutz",
+   "alerts": 2,
+   "with_id": 0,
+   "serious": 2,
+   "removed": 0,
+   "top_categories": [
+    [
+     "Electrical appliances and equipment",
+     1
+    ],
+    [
+     "Cosmetics",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Joom",
+   "alerts": 2,
+   "with_id": 1,
+   "serious": 2,
+   "removed": 0,
+   "top_categories": [
+    [
+     "Childcare articles and children's equipment",
+     2
+    ]
+   ]
+  },
+  {
+   "platform": ")",
+   "alerts": 1,
+   "with_id": 0,
+   "serious": 1,
+   "removed": 1,
+   "top_categories": [
+    [
+     "Other - Guardrail",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "eMAG",
+   "alerts": 1,
+   "with_id": 0,
+   "serious": 1,
+   "removed": 0,
+   "top_categories": [
+    [
+     "Lighting chains",
+     1
+    ]
+   ]
+  }
+ ]
+}

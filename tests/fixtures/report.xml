@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Safety-Gate xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<report_language>en</report_language><report_date>27-11-2026</report_date><report_year>2026</report_year><report_week>47</report_week>
+<notifications>
+ <order>1</order><caseNumber>SR/00001/26</caseNumber><publicationDate>25-11-2026</publicationDate>
+ <reference>https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119418</reference>
+ <category>Toys</category><product>Slime toy</product><brand>Test</brand><name>Fluffy</name>
+ <type_numberOfModel>X1</type_numberOfModel><barcode>8 435484 012345</barcode>
+ <riskType>Chemical</riskType><danger>Too much boron.</danger>
+ <measures>Type of economic operator taking notified measure(s): OtherCategory of measure(s): Removal of this product listing by the online marketplaceDate of entry into force: 17/11/2026</measures>
+ <notifyingCountry>Spain</notifyingCountry><countryOfOrigin>China</countryOfOrigin><level>Serious risk</level>
+ <pictures><picture>https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/1</picture></pictures>
+ <onlineTrader>Amazon(B0BRZ1NY47) / AliExpress(1005009946201968) /</onlineTrader>
+</notifications>
+<notifications>
+ <order>2</order><caseNumber>SR/00002/26</caseNumber><publicationDate>25-11-2026</publicationDate>
+ <reference>https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119419</reference>
+ <category>Electrical appliances and equipment</category><product>Charger</product>
+ <barcode xsi:nil="true"/><riskType>Electric shock</riskType><level>Serious risk</level>
+ <measures>Type of economic operator taking notified measure(s): ImporterCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 10/11/2026</measures>
+ <onlineTrader>Other(TEMU.com (unique identifier: 601100825958247)) /</onlineTrader>
+</notifications>
+<notifications>
+ <order>3</order><caseNumber>SR/00003/26</caseNumber><publicationDate>26-11-2026</publicationDate>
+ <reference>https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119420</reference>
+ <category>Cosmetics</category><product>Cream</product><level>Other risk level</level>
+ <onlineTrader xsi:nil="true"/>
+</notifications>
+</Safety-Gate>
