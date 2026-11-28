@@ -421,19 +421,6 @@
    ]
   },
   {
-   "platform": ")",
-   "alerts": 1,
-   "with_id": 0,
-   "serious": 1,
-   "removed": 1,
-   "top_categories": [
-    [
-     "Other - Guardrail",
-     1
-    ]
-   ]
-  },
-  {
    "platform": "eMAG",
    "alerts": 1,
    "with_id": 0,

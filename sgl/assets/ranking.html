@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safety Gate alerts by online platform</title>
+<meta name="description" content="How many EU Safety Gate alerts name each online marketplace, how often they give a listing ID and how often the listing was removed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Safety Gate alerts by platform</h1>
+<nav><a href="./">Search</a> · <a href="ranking.html" aria-current="page">Alerts by platform</a> · <a href="{{REPO}}">Code</a></nav>
+</header>
+<main>
+<p>Alerts notified from {{DATE_FROM}} to {{DATE_TO}} that name an online platform in the <code>onlineTrader</code> field. {{WITH_LISTING}} of {{TOTAL}} alerts name one. An alert that names two platforms counts once for each.</p>
+<p class="warn">This counts where national authorities looked and what they reported. It does not say that one platform sells more dangerous products than another: bigger platforms get more checks, and some authorities run campaigns on one marketplace at a time.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Platform</th><th>Alerts</th><th>With listing ID</th><th>Serious risk</th><th>Listing removed</th><th>Top categories</th></tr></thead>
+<tbody>
+{{RANKING_ROWS}}
+</tbody>
+</table>
+</div>
+<section class="notes">
+<h2>Method</h2>
+<ul>
+<li>Source: the weekly XML reports of <a href="{{SOURCE}}">Safety Gate</a>. The <code>onlineTrader</code> field is parsed segment by segment; platforms that come under "Other" (Temu, Shein, Bol.com, TikTok Shop…) are recognised by name or domain.</li>
+<li>"With listing ID": the alert gives at least one ID for that platform (ASIN, AliExpress item, eBay item…).</li>
+<li>"Listing removed": the measures include "Removal of this product listing by the online marketplace".</li>
+<li>"Own web shops" groups alerts that name a shop's own website rather than a marketplace.</li>
+<li>The code and the normalized data are in the <a href="{{REPO}}">repository</a>. Corrections are welcome as issues.</li>
+</ul>
+</section>
+</main>
+<footer>
+<p>Data: <a href="{{SOURCE}}">Safety Gate</a>, European Commission, reused under <a href="{{LICENCE}}">CC BY 4.0</a>, normalized by this project. Not affiliated with the European Commission. Code: MIT.</p>
+</footer>
+</body>
+</html>

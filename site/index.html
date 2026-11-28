@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safety Gate listings: did something you bought get an EU safety alert?</title>
+<meta name="description" content="Paste an Amazon, AliExpress, Temu, Shein or eBay link, a listing ID or a barcode and see if it appears in an EU Safety Gate alert. Runs in your browser.">
+<link rel="stylesheet" href="style.css">
+<script src="search.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Did it get a Safety Gate alert?</h1>
+<nav><a href="./" aria-current="page">Search</a> · <a href="ranking.html">Alerts by platform</a> · <a href="https://github.com/jesusborobia3/safety-gate-listings">Code</a></nav>
+</header>
+<main>
+<p>Paste a marketplace link (Amazon, AliExpress, Temu, Shein, eBay, Allegro…), a listing ID such as an ASIN, or the barcode (EAN/UPC) on the box. The search runs in your browser against <strong>1929</strong> EU <a href="https://ec.europa.eu/safety-gate-alerts/">Safety Gate</a> alerts from 2026-05-27 to 2026-11-26. Nothing you type is sent anywhere.</p>
+<form id="search" role="search">
+<label for="q" class="sr">Link, listing ID or barcode</label>
+<input id="q" name="q" type="search" placeholder="https://www.amazon.de/dp/B0…  ·  1005009946201968  ·  8435…" autocomplete="off" autofocus>
+<button type="submit">Search</button>
+</form>
+<p id="status" class="status">Loading data…</p>
+<section id="results" aria-live="polite"></section>
+
+<section class="notes">
+<h2>Before you trust the result</h2>
+<ul>
+<li>Of the 1929 alerts, 786 name a marketplace or web shop, only 366 give a listing ID and 985 give a barcode. A clone of the same product is often sold under a different ID.</li>
+<li><strong>No match does not mean the product is safe.</strong> A match means an authority notified that listing or barcode; read the official alert to see the exact model and batch.</li>
+<li>If you have a match: stop using the product, check the alert for a recall, and contact the seller or the marketplace.</li>
+<li>If no ID matches, the search falls back to words in the brand, name and model. Those matches are only hints.</li>
+</ul>
+</section>
+</main>
+<footer>
+<p>Data: <a href="https://ec.europa.eu/safety-gate-alerts/">Safety Gate</a>, European Commission, reused under <a href="https://commission.europa.eu/legal-notice_en">CC BY 4.0</a>. Normalized by this project (platform names unified, listing IDs and barcodes extracted). Product photos are not copied; each result links to the official alert, which is the reference. Not affiliated with the European Commission. Code: MIT.</p>
+</footer>
+</body>
+</html>

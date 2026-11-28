@@ -6,12 +6,14 @@ Safety Gate is the EU rapid alert system for dangerous non-food products. Its we
 
 ## Status
 
-Piece 1 of the plan: download, parse and normalize. No website yet.
+Pieces 1 and 2 of the plan: download, parse, normalize, and a static website in `site/`.
 
 ```
-python3 run.py            # downloads the last 26 weekly reports (cached in data/raw/)
+python3 run.py            # downloads the last 26 weekly reports (cached in data/raw/) and builds site/
 python3 run.py --no-fetch # rebuilds from the cache
-python3 -m unittest discover -s tests -t .
+python3 -m unittest discover -s tests -t .   # Python tests (also runs the Node tests if node is installed)
+node --test tests/search.test.js             # search logic only
+python3 -m http.server -d site 8000          # preview at http://localhost:8000
 ```
 
 Outputs in `data/out/`:
@@ -20,7 +22,12 @@ Outputs in `data/out/`:
 - `index.json`: search keys (`amazon:b0…`, `aliexpress:1005…`, `ean:843…`) mapped to alert IDs.
 - `stats.json`: alerts notified per platform.
 
-No dependencies, Python 3.10+.
+The website (`site/`):
+
+- `index.html`: paste a marketplace URL, a listing ID or a barcode. The ID is extracted from the URL in the browser (Amazon, AliExpress, eBay, Temu, Shein, Etsy, Allegro, Bol.com) and looked up in `data/search.json` (all alerts, ~240 KB gzipped). Barcodes are compared as GTIN-14, so EAN-8, UPC-A and EAN-13 all match. If no ID matches, it falls back to words in brand, name and model.
+- `ranking.html`: alerts per platform with the share that give a listing ID, serious risk and listing removed, plus the method.
+
+No dependencies, Python 3.10+. Node 18+ only for the JS tests.
 
 ## Caveats
 

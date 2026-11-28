@@ -64,7 +64,7 @@ def split_segments(raw: str) -> list[tuple[str, str]]:
     s = (raw or "").strip()
     i, n = 0, len(s)
     while i < n:
-        while i < n and s[i] in " /\t\n":
+        while i < n and s[i] in " /\t\n)":  # ")" sueltos de más en el origen
             i += 1
         if i >= n:
             break

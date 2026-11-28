@@ -6,6 +6,7 @@ import json
 import pathlib
 
 from .parse import parse_report
+from . import site
 
 REMOVAL = "Removal of this product listing by the online marketplace"
 
@@ -61,7 +62,7 @@ def platform_stats(alerts: list[dict]) -> list[dict]:
     return out
 
 
-def build(paths, out_dir: pathlib.Path) -> dict:
+def build(paths, out_dir: pathlib.Path, site_dir: pathlib.Path | None = None) -> dict:
     alerts = load_alerts(paths)
     out_dir.mkdir(parents=True, exist_ok=True)
     with_listing = [a for a in alerts if a["listings"]]
@@ -77,4 +78,6 @@ def build(paths, out_dir: pathlib.Path) -> dict:
         "platforms": platform_stats(with_listing),
     }
     (out_dir / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1))
+    if site_dir is not None:
+        site.render(alerts, stats, site_dir)
     return stats

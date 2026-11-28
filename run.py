@@ -17,7 +17,7 @@ if __name__ == "__main__":
         paths = sorted(raw.glob("*.xml"))
     else:
         paths = fetch_all(raw, weeks=args.weeks)
-    s = build(paths, ROOT / "data" / "out")
+    s = build(paths, ROOT / "data" / "out", ROOT / "site")
     print(f"{s['alerts_total']} alertas ({s['date_from']} a {s['date_to']}), "
           f"{s['alerts_with_listing']} con marketplace, {s['alerts_with_listing_id']} con ID, "
           f"{s['alerts_with_ean']} con EAN")

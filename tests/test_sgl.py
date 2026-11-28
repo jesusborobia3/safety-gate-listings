@@ -20,6 +20,10 @@ class TestSegments(unittest.TestCase):
         self.assertEqual(split_segments("Other(TEMU.com (unique identifier: 601100825958247)) /"),
                          [("Other", "TEMU.com (unique identifier: 601100825958247)")])
 
+    def test_stray_closing_parenthesis(self):
+        self.assertEqual(split_segments("Other(ManoMano ME90544942)) / "),
+                         [("Other", "ManoMano ME90544942")])
+
     def test_empty(self):
         self.assertEqual(split_segments(""), [])
         self.assertEqual(split_segments("Amazon() /"), [("Amazon", "")])
