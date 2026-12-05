@@ -1,5 +1,1213 @@
 [
  {
+  "id": "10119783",
+  "case": "SR/03379/26",
+  "date": "2026-12-04",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119783",
+  "category": "Toys",
+  "product": "Plastic toy",
+  "brand": "Dborki",
+  "name": "Crawling phone turtle",
+  "model": "XQS2033A",
+  "barcodes": [],
+  "risk_type": "Choking",
+  "risk_level": "Serious risk",
+  "danger": "The toy contains small parts (decorative elements). Moreover, the product has a protruding part (the detachable phone). Small children may put them in the mouth and choke. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-1",
+  "measures": [
+   "Recall of the product from end users"
+  ],
+  "country": "Belgium",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "AliExpress",
+    "listing_ids": [
+     "1005005064224602"
+    ],
+    "shop": null,
+    "raw": "AliExpress(1005005064224602)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119918",
+  "case": "SR/03507/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119918",
+  "category": "Decorative articles",
+  "product": "Decorative pastry",
+  "brand": "Shein",
+  "name": "3D simulation cake magnet",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Choking, Injuries",
+  "risk_level": "Serious risk",
+  "danger": "Due to its appearance, colour, form and shape, the product can easily be mistaken for foodstuff. A small child could bite the product, put it in the mouth and choke on it. Moreover, the magnet has a high magnetic flux (measured value up to 315.7 kG²mm²). If a child swallows two or more magnets, they could attract one another causing intestinal blockage or perforation. The product does not comply with the General Product Safety Regulation nor with the European standard EN 71-1.",
+  "measures": [
+   "Recall of the product from end users"
+  ],
+  "country": "Finland",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Shein",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(Shein)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119917",
+  "case": "SR/03494/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119917",
+  "category": "Clothing, textiles and fashion items",
+  "product": "Plastic coverall",
+  "brand": "",
+  "name": "Unisex Adults Raincoat Zipper",
+  "model": "1090-06121127 , 10991086, G18-403",
+  "barcodes": [],
+  "risk_type": "Chemical, Environment",
+  "risk_level": "Serious risk",
+  "danger": "The plastic material of the product has excessive concentrations of bis(2-ethylhexyl) phthalate (DEHP) and cadmium (measured values up to 20.12% and 0.0252% by weight, respectively).DEHP may harm the health by causing possible damage to the reproductive system. Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "Sweden",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "eBay",
+    "listing_ids": [
+     "147294060921"
+    ],
+    "shop": null,
+    "raw": "eBay(147294060921)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119880",
+  "case": "SR/03534/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119880",
+  "category": "Lighting equipment",
+  "product": "Night light",
+  "brand": "",
+  "name": "Rainbow Unicorn Night Light",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Environment",
+  "risk_level": "Serious risk",
+  "danger": "The solders of the product have an excessive concentration of lead (measure value up to 68% by weight).Lead poses a risk to the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive).",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Norway",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Temu",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(Temu)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119873",
+  "case": "SR/03502/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119873",
+  "category": "Jewellery",
+  "product": "Earrings",
+  "brand": "",
+  "name": "Une paire de boucles d'oreilles en cuivre doré pour bijoux de mariée",
+  "model": "LNE1434",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of lead and cadmium (measured values: 9.9% and 0.02% by weight, respectively). Lead is harmful to human health, accumulates in the body, can cause developmental neurotoxicity and may affect breast-fed or unborn children. Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace",
+   "Warning consumers of the risks"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Shein",
+    "listing_ids": [
+     "sj2305109096704266"
+    ],
+    "shop": null,
+    "raw": "Other(Shein: sj2305109096704266)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119782",
+  "case": "SR/03518/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119782",
+  "category": "Toys",
+  "product": "Trampoline",
+  "brand": "",
+  "name": "Trampoline pliable 3 en 1, pour l'intérieur et l'extérieur des tout-petits, avec guidon",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Injuries",
+  "risk_level": "Serious risk",
+  "danger": "The trampoline slips easily, leading to the user falling and suffering injuries. The product does not comply with the requirements of the Toy Safety Directive nor with the European standards EN 71-1 and EN 71-14.",
+  "measures": [
+   "Warning consumers of the risks",
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "AliExpress",
+    "listing_ids": [
+     "1005010224774330"
+    ],
+    "shop": null,
+    "raw": "AliExpress(1005010224774330)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119759",
+  "case": "SR/03542/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119759",
+  "category": "Hobby/sports equipment",
+  "product": "Fitness kit",
+  "brand": "Vevor",
+  "name": "Halb-Gymnastikball-Trainer (Set)",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The plastic material of the product has an excessive concentration of diisobutyl phthalate (DIBP) (measured value up to 14.88% by weight). This phthalate may harm the health of children, causing possible damage to their reproductive system. Additionally, the product has an excessive concentration of lead (measured value: 0.29% by weight). Lead is harmful to human health, accumulates in the body, can cause developmental neurotoxicity and may affect breast-fed or unborn children. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Ban on the marketing of the product and any accompanying measures",
+   "Recall of the product from end users"
+  ],
+  "country": "Germany",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0D5QYSV4P"
+    ],
+    "shop": null,
+    "raw": "Amazon(B0D5QYSV4P)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119757",
+  "case": "SR/03512/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119757",
+  "category": "Hobby/sports equipment",
+  "product": "Pilates ball",
+  "brand": "LANJUE",
+  "name": "Pilatesball",
+  "model": "blau",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The plastic material of the product has an excessive concentration of diisobutyl phthalate (DIBP) (measured value 71.5% by weight). This phthalate may harm the health by causing possible damage to the reproductive system. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Recall of the product from end users",
+   "Ban on the marketing of the product and any accompanying measures",
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Germany",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0BMT37GR6"
+    ],
+    "shop": null,
+    "raw": "Amazon(B0BMT37GR6)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119752",
+  "case": "SR/03480/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119752",
+  "category": "Toys",
+  "product": "Fancy-dress costume",
+  "brand": "Xerteam",
+  "name": "",
+  "model": "4739929",
+  "barcodes": [],
+  "risk_type": "Injuries",
+  "risk_level": "Serious risk",
+  "danger": "The product has long functional cords at the waist area. The cords may become trapped during various activities of a child, leading to injuries. This product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-1.",
+  "measures": [
+   "Warning consumers of the risks",
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0FHKQ7R1P"
+    ],
+    "shop": null,
+    "raw": "Amazon(B0FHKQ7R1P)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119687",
+  "case": "SR/03541/26",
+  "date": "2026-12-02",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119687",
+  "category": "Toys",
+  "product": "Squeeze toy",
+  "brand": "",
+  "name": "PINVI Cute Kawaii Food Squishies",
+  "model": "PZ-473",
+  "barcodes": [
+   "6974548174582"
+  ],
+  "risk_type": "Choking, Injuries",
+  "risk_level": "Serious risk",
+  "danger": "Due to its characteristic form, colour, appearance and size, the product may be mistaken for foodstuff. This may lead children to put it in the mouth and choke. Moreover, the toy has small parts (magnets) which can easily detach and have a high magnetic flux (measured value: 470 kG²mm²). A small child could put them in the mouth and choke on them. Moreover, due to the magnetic flux, if a child swallows two or more magnets, they could attract one another causing intestinal blockage or perforation. The product does not comply with the requirements of the Toy Safety Directive.nor with the European standard EN 71-1.",
+  "measures": [
+   "Withdrawal of the product from the market",
+   "Recall of the product from end users"
+  ],
+  "country": "Ireland",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "hugmietoys.ie",
+    "raw": "Other(hugmietoys.ie/)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119965",
+  "case": "SR/03540/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119965",
+  "category": "Toys",
+  "product": "Wooden toy",
+  "brand": "Eichhorn",
+  "name": "",
+  "model": "10 000 3806",
+  "barcodes": [
+   "4003046006704"
+  ],
+  "risk_type": "Choking",
+  "risk_level": "Serious risk",
+  "danger": "The toy consists of small parts (strut) which can easily detach. A small child could put them in the mouth and choke. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-1.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Fnac",
+    "listing_ids": [
+     "4003046006704"
+    ],
+    "shop": null,
+    "raw": "Other(FNAC(4003046006704))"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119962",
+  "case": "SR/03536/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119962",
+  "category": "Jewellery",
+  "product": "Necklace",
+  "brand": "Unknown",
+  "name": "",
+  "model": "Unknown",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of cadmium (measured value up to 37 % by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "Sweden",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "Fyndiq",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(Fyndiq)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119959",
+  "case": "SR/03539/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119959",
+  "category": "Jewellery",
+  "product": "Piercing",
+  "brand": "Unknown",
+  "name": "",
+  "model": "Unknown",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of cadmium (measured value: 61.1% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer.Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Sweden",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "Fyndiq",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(Fyndiq)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119882",
+  "case": "SR/03533/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119882",
+  "category": "Toys",
+  "product": "Toy robot",
+  "brand": "",
+  "name": "Robot Bot Pioneer",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Environment",
+  "risk_level": "Serious risk",
+  "danger": "The solders in the product have an excessive concentration of lead and cadmium (measured values up to 76% and 0.21% by weight, respectively). Lead and cadmium pose a risk to the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive).",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Norway",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "kidzly.no",
+    "raw": "Other(www.kidzly.no)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119859",
+  "case": "SR/03547/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119859",
+  "category": "Toys",
+  "product": "Toy bow",
+  "brand": "",
+  "name": "Archery kit, sport set",
+  "model": "988-686A1",
+  "barcodes": [],
+  "risk_type": "Choking, Injuries",
+  "risk_level": "Serious risk",
+  "danger": "The product has small parts (the suction cups on the arrows) that can easily detach. A small child may put them in the mouth and choke. In addition, the arrows can be shot without protective components and cause injuries. The product does not comply with the requirements of the Toy Safety Directive nor with European standard EN 71-1.",
+  "measures": [
+   "Warning consumers of the risks",
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "eBay",
+    "listing_ids": [
+     "287228579680"
+    ],
+    "shop": null,
+    "raw": "eBay(287228579680)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119819",
+  "case": "SR/03543/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119819",
+  "category": "Electrical appliances and equipment",
+  "product": "Laser projector",
+  "brand": "GLOBEREX",
+  "name": "Mini laser stage light",
+  "model": "EMS-07",
+  "barcodes": [],
+  "risk_type": "Damage to sight",
+  "risk_level": "Serious risk",
+  "danger": "The laser beam is too powerful (measured value up to 11.26 mW). Direct viewing of the laser beam could cause damage to sight. The product does not comply with the General Product Safety Regulation nor with the European standard EN 60825-1.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "TikTok Shop",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(TikTok)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119805",
+  "case": "SR/03548/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119805",
+  "category": "Clothing, textiles and fashion items",
+  "product": "Children's shoes",
+  "brand": "Partyking",
+  "name": "LED Shoes child",
+  "model": "PK02166",
+  "barcodes": [
+   "7333084062071"
+  ],
+  "risk_type": "Chemical, Environment",
+  "risk_level": "Serious risk",
+  "danger": "The solders in the product have an excessive concentration of lead (measured value: up to 72 % by weight).The plastic material of the cable has an excessive concentration of bis(2-ethylhexyl) phthalate (DEHP), lead and short chain chlorinated paraffins (SCCPs) (measured values up to 7.9 %, 0.13% and 0.31 % by weight, respectively).Lead poses a risk to the environment.SCCPs persist in the environment, are toxic to aquatic organisms at low concentrations and bio-accumulate in wildlife and humans, posing a risk to human health and the environment. Prolonged exposure to them through the skin may cause cancer.DEHP poses a risk to human health and the environment. The product does not comply with the Persistent Organic Pollutants (POP) Regulation nor with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS Directive).",
+  "measures": [
+   "Recall of the product from end users"
+  ],
+  "country": "Sweden",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "partyking.se",
+    "raw": "Other(www.partyking.se)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119677",
+  "case": "SR/03439/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119677",
+  "category": "Hand tools",
+  "product": "Screwdriver",
+  "brand": "FACOM",
+  "name": "Tournevis",
+  "model": "ATP2X125VEPB",
+  "barcodes": [
+   "3662424096594"
+  ],
+  "risk_type": "Electric shock",
+  "risk_level": "Serious risk",
+  "danger": "The screwdriver is not adequately insulated, although it is indicated on the product that this was the case. If the screwdriver is used on or near live electrical components the user could receive an electric shock. The product does not comply with the General Product Safety Regulation.",
+  "measures": [
+   "Recall of the product from end users",
+   "Withdrawal of the product from the market",
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "France",
+  "listings": [
+   {
+    "platform": "Allegro",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Allegro()"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119615",
+  "case": "SR/03551/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119615",
+  "category": "Toys",
+  "product": "Fancy-dress costume",
+  "brand": "",
+  "name": "QhgPnt Toddler Ghost Costume",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Asphyxiation, Strangulation, Suffocation",
+  "risk_level": "Serious risk",
+  "danger": "The costume has long functional cords with free ends in the neck area. These cords could become trapped during the child’s various activities, leading to strangulation.Moreover, the plastic bag packaging is too thin. If a child places the plastic bag over their head, they could suffocate. The product does not comply with the requirements of the Toy Safety Directive.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "United Kingdom in respect of Northern Ireland",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0HBBWM2B8"
+    ],
+    "shop": null,
+    "raw": "Amazon(ASIN: B0HBBWM2B8)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119563",
+  "case": "SR/03516/26",
+  "date": "2026-12-01",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119563",
+  "category": "Machinery",
+  "product": "Food processor",
+  "brand": "",
+  "name": "Futter- und Gemüsezerkleinerer",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Injuries",
+  "risk_level": "Serious risk",
+  "danger": "The product does not provide sufficient protection against contact with the rotating cutting blades. The blades can be reached through the opening with fingers or hands. This creates a risk of serious cuts or injuries during use, including possible partial amputation of fingers. The product does not comply with the requirements of the Machinery Directive nor with the European standard EN 60204-1.",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Germany",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "firewalky.com",
+    "raw": "Other(https://firewalky.com/)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119844",
+  "case": "SR/03449/26",
+  "date": "2026-11-30",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119844",
+  "category": "Jewellery",
+  "product": "Ring",
+  "brand": "",
+  "name": "Ring",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of cadmium (measured value: 81.2% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. Moreover, the rate of nickel release is too high (measured value up to 0.88 µg/cm2/week). Nickel is a strong sensitiser and causes allergic reactions if present in articles that come into direct and prolonged contact with the skin. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "Belgium",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0D9FLKM7K"
+    ],
+    "shop": null,
+    "raw": "Amazon(B0D9FLKM7K)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119787",
+  "case": "SR/03510/26",
+  "date": "2026-11-30",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119787",
+  "category": "Electrical appliances and equipment",
+  "product": "Standing fan",
+  "brand": "KUMTEL",
+  "name": "3IN1 ELECTRIC FAN 18\"",
+  "model": "KTF - 310",
+  "barcodes": [
+   "8694740429553"
+  ],
+  "risk_type": "Electric shock",
+  "risk_level": "Serious risk",
+  "danger": "The product is not adequately insulated. The user could have access to live parts and receive an electric shock. The product does not comply with the requirements of the Low Voltage Directive.",
+  "measures": [
+   "Ban on the marketing of the product and any accompanying measures"
+  ],
+  "country": "Greece",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Skroutz",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(skroutz.gr)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119934",
+  "case": "SR/03497/26",
+  "date": "2026-11-27",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119934",
+  "category": "Laser pointers",
+  "product": "Laser pointer",
+  "brand": "Elzle",
+  "name": "100M remote control distance. Laser presenter",
+  "model": "PT2301-BLACK",
+  "barcodes": [
+   "751713583426"
+  ],
+  "risk_type": "Damage to sight",
+  "risk_level": "Serious risk",
+  "danger": "The laser beam is too powerful (measured value up to 5.84 mW). Direct viewing of the laser beam could cause damage to sight. The product does not comply with the General Product Safety Regulation nor with the European standard EN 60825-1.",
+  "measures": [
+   "Recall of the product from end users",
+   "Withdrawal of the product from the market",
+   "Warning consumers of the risks"
+  ],
+  "country": "Spain",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0FNWDW5N4"
+    ],
+    "shop": null,
+    "raw": "Amazon(ASIN: B0FNWDW5N4)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119904",
+  "case": "SR/03500/26",
+  "date": "2026-11-27",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119904",
+  "category": "Toys",
+  "product": "Wooden toy",
+  "brand": "Shein",
+  "name": "Toy eggs",
+  "model": "DC-Simulation Egg",
+  "barcodes": [],
+  "risk_type": "Choking",
+  "risk_level": "Serious risk",
+  "danger": "The toy consists of small parts (eggs) which can easily detach. A small child could put them in the mouth and choke. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-1.",
+  "measures": [
+   "Recall of the product from end users"
+  ],
+  "country": "Finland",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "Shein",
+    "listing_ids": [
+     "sk25070771564058256"
+    ],
+    "shop": null,
+    "raw": "Other(Shein: sk25070771564058256)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119858",
+  "case": "SR/03501/26",
+  "date": "2026-11-27",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119858",
+  "category": "Electrical appliances and equipment",
+  "product": "Charger",
+  "brand": "vhbw",
+  "name": "Chargeur universel pour tondeuses",
+  "model": "XTD-0501000",
+  "barcodes": [],
+  "risk_type": "Electric shock",
+  "risk_level": "Serious risk",
+  "danger": "The internal wires of the product connected to the mains are not fixed correctly. In addition, the insulation distance between the live parts connected to the mains and the accessible parts is insufficient. Consequently, the user may receive an electric shock. The product does not comply with the requirements of the Low Voltage Directive.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Fnac",
+    "listing_ids": [
+     "46763651"
+    ],
+    "shop": null,
+    "raw": "Other(FNAC: 46763651)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119843",
+  "case": "SR/03503/26",
+  "date": "2026-11-27",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119843",
+  "category": "Construction products",
+  "product": "Smoke detector",
+  "brand": "",
+  "name": "Secutek",
+  "model": "HAS76, VIP-909N",
+  "barcodes": [
+   "08596688012531"
+  ],
+  "risk_type": "Asphyxiation, Burns, Fire",
+  "risk_level": "Serious risk",
+  "danger": "The product is not sensitive enough to detect smoke. As a result, it cannot perform its function. Fire and/or smoke may develop without occupants in a building being warned about it, causing a risk of asphyxiation, burns and fire. The product does not comply with the Construction Products Regulation nor with the European standard EN 14604.",
+  "measures": [
+   "Withdrawal of the product from the market",
+   "Recall of the product from end users",
+   "Warning consumers of the risks"
+  ],
+  "country": "Slovakia",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "spyobchod.sk",
+    "raw": "Other(www.spyobchod.sk)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119825",
+  "case": "SR/03508/26",
+  "date": "2026-11-27",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119825",
+  "category": "Toys",
+  "product": "Soft toy",
+  "brand": "",
+  "name": "Pinguin",
+  "model": "260922LRQ05-WJHZLDE5",
+  "barcodes": [],
+  "risk_type": "Choking",
+  "risk_level": "Serious risk",
+  "danger": "The toy has small parts (zipper slider) that can easily detach. A small child could put them in the mouth and choke. The product does not comply with the requirements of the Toy Safety Directive nor with European standard EN 71-1.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "Austria",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0HL3V9SCQ"
+    ],
+    "shop": null,
+    "raw": "Amazon(B0HL3V9SCQ)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119988",
+  "case": "SR/03479/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119988",
+  "category": "Decorative articles",
+  "product": "Water beads",
+  "brand": "Runfeng",
+  "name": "20000 Pieces Water Beads Colorful, Biodegradable Balls",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Choking, Injuries",
+  "risk_level": "Serious risk",
+  "danger": "The product expands in size when in contact with water. If a child puts the product in the mouth or swallows it, contact with saliva or stomach liquids will cause the product to expand, which can result in occlusion of the respiratory tract or intestinal blockage. The product does not comply with the General Product Safety Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "United Kingdom in respect of Northern Ireland",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0CPSK6QZ9"
+    ],
+    "shop": null,
+    "raw": "Amazon(B0CPSK6QZ9)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119973",
+  "case": "SR/03461/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119973",
+  "category": "Jewellery",
+  "product": "Ring",
+  "brand": "",
+  "name": "",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of cadmium (measured value up to 91.3% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "Belgium",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Wish",
+    "listing_ids": [
+     "60890d70d74203601eca1f2d"
+    ],
+    "shop": null,
+    "raw": "Wish(60890d70d74203601eca1f2d)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119969",
+  "case": "SR/03465/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119969",
+  "category": "Jewellery",
+  "product": "Ring set",
+  "brand": "",
+  "name": "Ring set",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of cadmium (measured value up to 83.1% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. Moreover, the rate of nickel release is too high (measured value up to 15.7 µg/cm2/week). Nickel is a strong sensitiser and causes allergic reactions if present in articles that come into direct and prolonged contact with the skin. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "Belgium",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Wish",
+    "listing_ids": [
+     "5f3de461e56a4020d45737de"
+    ],
+    "shop": null,
+    "raw": "Wish(5f3de461e56a4020d45737de)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119960",
+  "case": "SR/03466/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119960",
+  "category": "Jewellery",
+  "product": "Earrings",
+  "brand": "YEBO",
+  "name": "PEARL earrings NAVY PEARL",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The rate of nickel release is too high (measured value up to 3.04 µg/cm2/week). Nickel is a strong sensitiser and causes allergic reactions if present in articles that come into direct and prolonged contact with the skin. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Sweden",
+  "origin": "South Africa",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "yebo.se",
+    "raw": "Other(yebo.se)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119956",
+  "case": "SR/03472/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119956",
+  "category": "Toys",
+  "product": "Toy rattle",
+  "brand": "Nina's",
+  "name": "Koala Wooden Shaker",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Choking",
+  "risk_level": "Serious risk",
+  "danger": "The toy has small parts (rattle elements) that can easily detach. A small child could put them in the mouth and choke. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-1.",
+  "measures": [
+   "Recall of the product from end users"
+  ],
+  "country": "Malta",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "Nina's",
+    "raw": "Other(Nina's)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119943",
+  "case": "SR/03467/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119943",
+  "category": "Childcare articles and children's equipment",
+  "product": "Baby sleeping bag",
+  "brand": "YappyKids",
+  "name": "",
+  "model": "Hakki",
+  "barcodes": [
+   "4754010385447"
+  ],
+  "risk_type": "Suffocation",
+  "risk_level": "Serious risk",
+  "danger": "The neck opening may cover the nose and mouth of the child during sleep or while unsupervised. This could lead the child to suffocate. This product does not comply with General Product Safety Regulation nor with the European standard EN 16781.",
+  "measures": [
+   "Recall of the product from end users",
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Estonia",
+  "origin": "Latvia",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "yappykids.com",
+    "raw": "Other(www.yappykids.com/en/)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119932",
+  "case": "SR/03487/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119932",
+  "category": "Toys",
+  "product": "Electric plush toy",
+  "brand": "",
+  "name": "Soothing Koala",
+  "model": "P09-05-05",
+  "barcodes": [
+   "9385762919540"
+  ],
+  "risk_type": "Environment",
+  "risk_level": "Serious risk",
+  "danger": "The solders in the product have an excessive concentration of lead and cadmium (measured values up to 76.1% and 0.29% by weight, respectively).Lead poses a risk to the environment. Cadmium bio-accumulates and poses a risk to the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive).",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Sweden",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Fyndiq",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(www.Fyndiq.se)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119910",
+  "case": "SR/03483/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119910",
+  "category": "Electrical appliances and equipment",
+  "product": "Portable fan",
+  "brand": "",
+  "name": "Handheld portable turbo fan",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Environment",
+  "risk_level": "Serious risk",
+  "danger": "The solders in the product have an excessive concentration of lead (measured value up to 82.6% by weight).Lead poses a risk to the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive).",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Sweden",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "eBay",
+    "listing_ids": [
+     "377111391617"
+    ],
+    "shop": null,
+    "raw": "eBay(377111391617)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119898",
+  "case": "SR/03463/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119898",
+  "category": "Jewellery",
+  "product": "Bracelet",
+  "brand": "MebyDrea",
+  "name": "",
+  "model": "611A",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of lead (measured value up to 2.99% by weight). Lead is harmful to human health, accumulates in the body and may affect breast-fed or unborn children. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Sweden",
+  "origin": "Sweden",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "mebydrea.se",
+    "raw": "Other(www.mebydrea.se)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119845",
+  "case": "SR/03455/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119845",
+  "category": "Jewellery",
+  "product": "Necklace",
+  "brand": "",
+  "name": "Collier pour femme en chaîne dorée plaquée cuivre",
+  "model": "",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The rate of nickel release is too high (measured value up to 8.5 µg/cm2/week). Nickel is a strong sensitiser and causes allergic reactions if present in articles that come into direct and prolonged contact with the skin. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Removal of this product listing by the online marketplace",
+   "Warning consumers of the risks"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Shein",
+    "listing_ids": [
+     "sj2404030588579508"
+    ],
+    "shop": null,
+    "raw": "Other(SHEIN (sj2404030588579508))"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119813",
+  "case": "SR/03495/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119813",
+  "category": "Toys",
+  "product": "Wooden ride-on toy",
+  "brand": "",
+  "name": "Motricité Hêtre Jouet Équilibre Porteur Enfant En Bois pour Jeunes Enfants",
+  "model": "STK0157138493",
+  "barcodes": [],
+  "risk_type": "Entrapment",
+  "risk_level": "Serious risk",
+  "danger": "The toy has spaces between the wheels and the body of the toy, which are too big. A child playing with this ride-on toy may trap their fingers between the wheels and the body of the toy The product does not comply with the requirements of the Toy Safety Directive nor with the European Standard EN 71-1.",
+  "measures": [
+   "Removal of this product listing by the online marketplace"
+  ],
+  "country": "France",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "eBay",
+    "listing_ids": [
+     "206439233853"
+    ],
+    "shop": null,
+    "raw": "eBay(206439233853)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119803",
+  "case": "SR/03468/26",
+  "date": "2026-11-26",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119803",
+  "category": "Jewellery",
+  "product": "Watch",
+  "brand": "",
+  "name": "",
+  "model": "DW5863-Gd",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The rate of nickel release is too high (measured value up to 40.2 µg/cm2/week). Nickel is a strong sensitiser and causes allergic reactions if present in articles that come into direct and prolonged contact with the skin. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Withdrawal of the product from the market",
+   "Recall of the product from end users"
+  ],
+  "country": "Malta",
+  "origin": "Unknown",
+  "listings": [
+   {
+    "platform": "AliExpress",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "AliExpress()"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
   "id": "10119312",
   "case": "SR/03025/26",
   "date": "2026-11-26",
@@ -3426,92 +4634,6 @@
   "has_pictures": true
  },
  {
-  "id": "10119279",
-  "case": "SR/03022/26",
-  "date": "2026-11-12",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119279",
-  "category": "Childcare articles and children's equipment",
-  "product": "Stair gate",
-  "brand": "relaxdays",
-  "name": "Treppenschutzgitter ohne Bohren",
-  "model": "10051641_8156",
-  "barcodes": [
-   "4052025855758"
-  ],
-  "risk_type": "Entrapment, Injuries, Strangulation",
-  "risk_level": "Serious risk",
-  "danger": "The stair gate's gaps are large enough for a small child to slide through and become trapped, leading to a risk of suffocation. The product does not comply with the General Product Safety Regulation nor with the European standard EN 1930.",
-  "measures": [
-   "Withdrawal of the product from the market",
-   "Recall of the product from end users"
-  ],
-  "country": "Germany",
-  "origin": "Germany",
-  "listings": [
-   {
-    "platform": "Kaufland",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Other(www.kaufland.de)"
-   },
-   {
-    "platform": "Amazon",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Amazon()"
-   },
-   {
-    "platform": "Other",
-    "listing_ids": [],
-    "shop": "relaxdays.de",
-    "raw": "Other(relaxdays.de)"
-   },
-   {
-    "platform": "Otto",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Other(otto.de)"
-   },
-   {
-    "platform": "Bol.com",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Other(bol.com)"
-   },
-   {
-    "platform": "Temu",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Other(TEMU)"
-   },
-   {
-    "platform": "Other",
-    "listing_ids": [],
-    "shop": "home24.de",
-    "raw": "Other(home24.de)"
-   },
-   {
-    "platform": "ManoMano",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Other(manomano.fr)"
-   },
-   {
-    "platform": "Other",
-    "listing_ids": [],
-    "shop": "XXXLutz",
-    "raw": "Other(XXXLutz)"
-   },
-   {
-    "platform": "Other",
-    "listing_ids": [],
-    "shop": "Unite",
-    "raw": "Other(Unite)"
-   }
-  ],
-  "has_pictures": true
- },
- {
   "id": "10119648",
   "case": "SR/03188/26",
   "date": "2026-11-11",
@@ -4718,37 +5840,6 @@
     "listing_ids": [],
     "shop": "next.lu",
     "raw": "Other(next.lu)"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10099532",
-  "case": "OR/00126/26",
-  "date": "2026-11-10",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10099532",
-  "category": "Cosmetics",
-  "product": "Cream",
-  "brand": "CBD Vital",
-  "name": "Kühlende CBD Creme, Cool",
-  "model": "",
-  "barcodes": [
-   "9120071861803"
-  ],
-  "risk_type": "Chemical",
-  "risk_level": "Other risk levels",
-  "danger": "The product contains cannabidiol and delta-9-tetrahydrocannabinol (measured value up to 0.5 and 0.3% by weight, respectively), which are psychoactive substances that can cause central nervous system disorders. The product does not comply with the Cosmetic Products Regulation.",
-  "measures": [
-   "Stop of sales"
-  ],
-  "country": "Germany",
-  "origin": "Austria",
-  "listings": [
-   {
-    "platform": "Other",
-    "listing_ids": [],
-    "shop": "gruenesgold.de",
-    "raw": "Other(https://gruenesgold.de/collections/cbd-kosmetik/products/cbd-vital-arthro-cool)"
    }
   ],
   "has_pictures": true
@@ -8630,39 +9721,6 @@
     ],
     "shop": null,
     "raw": "AliExpress(1005008852358555-12000046948584743)"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10119153",
-  "case": "SR/02914/26",
-  "date": "2026-10-13",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119153",
-  "category": "Other - Guardrail",
-  "product": "Guardrail",
-  "brand": "SOGEM",
-  "name": "Garde-corps RONDO+ aluminium anthracite fixation sol béton – Kit de départ PRIMO",
-  "model": "3575, Kit rondo RAL 7016, SECUNDO- 3575 -",
-  "barcodes": [
-   "5400496615002"
-  ],
-  "risk_type": "Injuries",
-  "risk_level": "Serious risk",
-  "danger": "The height of the guardrail is insufficient and therefore does not protect against falls. Additionally, the spacing between the rails is too large. A child could slip between them and fall. The product does not comply with the General Product Safety Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "France",
-  "origin": "Belgium",
-  "listings": [
-   {
-    "platform": "ManoMano",
-    "listing_ids": [
-     "ME90544942"
-    ],
-    "shop": null,
-    "raw": "Other(ManoMano ME90544942)"
    }
   ],
   "has_pictures": true
@@ -16190,20 +17248,20 @@
   "origin": "People's Republic of China",
   "listings": [
    {
-    "platform": "AliExpress",
-    "listing_ids": [
-     "1005009820314024"
-    ],
-    "shop": null,
-    "raw": "AliExpress(1005009820314024-12000050272933084)"
-   },
-   {
     "platform": "Amazon",
     "listing_ids": [
      "B0F2TQXDJ"
     ],
     "shop": null,
     "raw": "Amazon(B0F2TQXDJ)"
+   },
+   {
+    "platform": "AliExpress",
+    "listing_ids": [
+     "1005009820314024"
+    ],
+    "shop": null,
+    "raw": "AliExpress(1005009820314024-12000050272933084)"
    }
   ],
   "has_pictures": true
@@ -21271,16 +22329,16 @@
   "origin": "People's Republic of China",
   "listings": [
    {
-    "platform": "Amazon",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Amazon()"
-   },
-   {
     "platform": "Wish",
     "listing_ids": [],
     "shop": null,
     "raw": "Wish()"
+   },
+   {
+    "platform": "Amazon",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Amazon()"
    }
   ],
   "has_pictures": true
@@ -21391,18 +22449,18 @@
   "origin": "People's Republic of China",
   "listings": [
    {
-    "platform": "Amazon",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Amazon()"
-   },
-   {
     "platform": "AliExpress",
     "listing_ids": [
      "1005007087317638"
     ],
     "shop": null,
     "raw": "AliExpress(1005007087317638)"
+   },
+   {
+    "platform": "Amazon",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Amazon()"
    }
   ],
   "has_pictures": true
@@ -21428,16 +22486,16 @@
   "origin": "Unknown",
   "listings": [
    {
-    "platform": "Amazon",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Amazon()"
-   },
-   {
     "platform": "Other",
     "listing_ids": [],
     "shop": "Société Colibri - MANO MANO",
     "raw": "Other(Société Colibri - MANO MANO)"
+   },
+   {
+    "platform": "Amazon",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Amazon()"
    }
   ],
   "has_pictures": true
@@ -21466,16 +22524,16 @@
   "origin": "People's Republic of China",
   "listings": [
    {
-    "platform": "Amazon",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Amazon()"
-   },
-   {
     "platform": "TikTok Shop",
     "listing_ids": [],
     "shop": null,
     "raw": "Other(TIK TOK)"
+   },
+   {
+    "platform": "Amazon",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Amazon()"
    }
   ],
   "has_pictures": true
@@ -21504,6 +22562,14 @@
   "origin": "People's Republic of China",
   "listings": [
    {
+    "platform": "eBay",
+    "listing_ids": [
+     "187389996247"
+    ],
+    "shop": null,
+    "raw": "eBay(187389996247)"
+   },
+   {
     "platform": "AliExpress",
     "listing_ids": [],
     "shop": null,
@@ -21514,14 +22580,6 @@
     "listing_ids": [],
     "shop": null,
     "raw": "Amazon()"
-   },
-   {
-    "platform": "eBay",
-    "listing_ids": [
-     "187389996247"
-    ],
-    "shop": null,
-    "raw": "eBay(187389996247)"
    }
   ],
   "has_pictures": true
@@ -23222,16 +24280,16 @@
   "origin": "People's Republic of China",
   "listings": [
    {
-    "platform": "Shein",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Other(fr.shein.com)"
-   },
-   {
     "platform": "Amazon",
     "listing_ids": [],
     "shop": null,
     "raw": "Amazon(-)"
+   },
+   {
+    "platform": "Shein",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "Other(fr.shein.com)"
    }
   ],
   "has_pictures": true
@@ -25655,16 +26713,16 @@
   "origin": "People's Republic of China",
   "listings": [
    {
-    "platform": "AliExpress",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "AliExpress()"
-   },
-   {
     "platform": "Amazon",
     "listing_ids": [],
     "shop": null,
     "raw": "Amazon()"
+   },
+   {
+    "platform": "AliExpress",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "AliExpress()"
    }
   ],
   "has_pictures": true
@@ -27520,18 +28578,18 @@
   "origin": "People's Republic of China",
   "listings": [
    {
+    "platform": "AliExpress",
+    "listing_ids": [],
+    "shop": null,
+    "raw": "AliExpress()"
+   },
+   {
     "platform": "Amazon",
     "listing_ids": [
      "B0FDQ43JHG"
     ],
     "shop": null,
     "raw": "Amazon(ASIN B0FDQ43JHG)"
-   },
-   {
-    "platform": "AliExpress",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "AliExpress()"
    }
   ],
   "has_pictures": true
@@ -83560,39 +84618,6 @@
   "has_pictures": true
  },
  {
-  "id": "10092068",
-  "case": "A12/03599/24",
-  "date": "2024-12-09",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092068",
-  "category": "Laser pointers",
-  "product": "Laser pointer",
-  "brand": "Burnnove",
-  "name": "Astronaut Nebula projector / Star projection lamp",
-  "model": "HR-F3",
-  "barcodes": [],
-  "risk_type": "Damage to sight",
-  "risk_level": "Serious risk",
-  "danger": "The laser beam is too powerful and is not adequately labelled. Direct viewing of the laser beam could cause damage to sight. The product does not comply with the requirements of the General Product Safety Directive nor with the European standard EN 60825-1.",
-  "measures": [
-   "Recall of the product from end users",
-   "Stop of sales"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0C3QHL3LP"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN:B0C3QHL3LP)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
   "id": "10092201",
   "case": "A12/03447/24",
   "date": "2024-12-02",
@@ -84059,619 +85084,6 @@
     ],
     "shop": null,
     "raw": "Amazon (ASIN: B09QYY65VP)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10092066",
-  "case": "A12/03208/24",
-  "date": "2024-11-20",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092066",
-  "category": "Toys",
-  "product": "Toy torch light",
-  "brand": "",
-  "name": "Lampe de poche de projection, jouet pour enfant, dessin animé, jeux de motif du père noël",
-  "model": "8812",
-  "barcodes": [],
-  "risk_type": "Chemical, Choking, Damage to sight",
-  "risk_level": "Serious risk",
-  "danger": "The battery compartment can be easily opened, leaving the button batteries accessible. A child may put them in the mouth, which could cause them to choke or they can be swallowed, which could cause damage to the child’s gastrointestinal tract. The beam intensity of the white LED is too powerful. Direct viewing of the beam could cause damage to sight. The product does not comply with the requirements of the Toy Safety Directive nor with the European standards EN 71-1, EN 71-2, EN 71-3 and EN 62115.",
-  "measures": [
-   "Removal of this product listing by the online marketplace",
-   "Warning consumers of the risks"
-  ],
-  "country": "France",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Wish",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Wish",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091991",
-  "case": "A12/03212/24",
-  "date": "2024-11-20",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091991",
-  "category": "Jewellery",
-  "product": "Jewellery set",
-  "brand": "KONFEN",
-  "name": "Boho Türkis Schmuckset für Damen, Bohemien Halskette und Ohrringe Set, Muschel Muschelketten",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: 41% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace",
-   "Recall of the product from end users"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0CRV84C96"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN B0CRV84C96)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091987",
-  "case": "A12/03186/24",
-  "date": "2024-11-20",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091987",
-  "category": "Jewellery",
-  "product": "Brooches set",
-  "brand": "",
-  "name": "EMSea 12 Stücke Kristall Broschen Blumen Strass Brosche Verzierte Brosche aus Legierung Dekorative",
-  "model": "CL200-B CL200-B*M2404180007 EMCDE_CL200-B FBA",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The brooches have an excessive concentration of cadmium and lead (measured value up to 88% and 46% by weight, respectively). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. Lead is harmful to human health, accumulates in the body, can cause developmental neurotoxicity and may affect breast-fed or unborn children. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "Unknown",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0B514MP5F"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN B0B514MP5F)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091976",
-  "case": "A12/03173/24",
-  "date": "2024-11-20",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091976",
-  "category": "Jewellery",
-  "product": "Bracelet",
-  "brand": "LUTER",
-  "name": "Einhorn Armband, rosa Einhorn Charm Armband für Mädchen Niedliches Verstellbares Einhorn Armba",
-  "model": "A32043, X001X1ZK5D",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: 35 % by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0C6XBSLD7"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B0C6XBSLD7)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091974",
-  "case": "A12/03177/24",
-  "date": "2024-11-20",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091974",
-  "category": "Jewellery",
-  "product": "Jewellery set",
-  "brand": "DkakoJew",
-  "name": "Süße Katze Halskette Armband Set für Mädchen, Katze Anhänger, Katzenanhänger Halskette Katz",
-  "model": "X001UP4LQB",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: 84 % by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0CGM7RT78"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B0CGM7RT78)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10092056",
-  "case": "A12/03233/24",
-  "date": "2024-11-19",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092056",
-  "category": "Toys",
-  "product": "Fancy dress costume",
-  "brand": "",
-  "name": "Enfant garçons filles Clown Costume Halloween cirque à pois Clown vêtements avec chapeau perruque DE",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Strangulation",
-  "risk_level": "Serious risk",
-  "danger": "The product has non-detachable functional cords in the neck area, in which a child can become trapped during various activities, leading to strangulation. The product does not comply with the requirements of the Toy Safety Directive nor of the European standard EN 71-1.",
-  "measures": [
-   "Warning consumers of the risks",
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "France",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Wish",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "Wish",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10092044",
-  "case": "A12/03204/24",
-  "date": "2024-11-15",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092044",
-  "category": "Childcare articles and children's equipment",
-  "product": "Teething necklace",
-  "brand": "",
-  "name": "",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Choking",
-  "risk_level": "Serious risk",
-  "danger": "The necklace can easily break, releasing small parts (the beads). A small child may put them in the mouth and choke. The product does not comply with the requirements of the General Product Safety Directive nor with the European standard EN 71-1.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "France",
-  "origin": "Lithuania",
-  "listings": [
-   {
-    "platform": "AliExpress",
-    "listing_ids": [
-     "32991310284"
-    ],
-    "shop": null,
-    "raw": "AliExpress (unique identifier: 32991310284)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10092043",
-  "case": "A12/03201/24",
-  "date": "2024-11-15",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092043",
-  "category": "Childcare articles and children's equipment",
-  "product": "Teething necklace",
-  "brand": "",
-  "name": "",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Choking",
-  "risk_level": "Serious risk",
-  "danger": "The necklace can easily break, resulting in small parts (the beads). A small child may put them in the mouth and choke. The product does not comply with the requirements of the General Product Safety Directive nor with the European standard EN 71-1.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "France",
-  "origin": "Lithuania",
-  "listings": [
-   {
-    "platform": "AliExpress",
-    "listing_ids": [
-     "1005003213863609"
-    ],
-    "shop": null,
-    "raw": "AliExpress (unique identifier: 1005003213863609)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091992",
-  "case": "A12/03193/24",
-  "date": "2024-11-15",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091992",
-  "category": "Toys",
-  "product": "Children's fancy dress",
-  "brand": "",
-  "name": "Costume Musculaire Iron Man pour Enfants, Smile Hero Cosplay, Combinaison, Masque, Gants",
-  "model": "Color: style 1, QW0129 - cn1079473327oidae",
-  "barcodes": [
-   "753599873201"
-  ],
-  "risk_type": "Strangulation",
-  "risk_level": "Serious risk",
-  "danger": "The product has long functional cords in the neck area.These cords can become trapped during various activities of a child, leading to strangulation. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 14682.",
-  "measures": [
-   "Removal of this product listing by the online marketplace",
-   "Warning consumers of the risks"
-  ],
-  "country": "France",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "AliExpress",
-    "listing_ids": [],
-    "shop": null,
-    "raw": "AliExpress",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091960",
-  "case": "A12/03200/24",
-  "date": "2024-11-15",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091960",
-  "category": "Cosmetics",
-  "product": "Tanning product",
-  "brand": "Arual",
-  "name": "Activador Solar",
-  "model": "",
-  "barcodes": [
-   "8436012783242"
-  ],
-  "risk_type": "Health risk / other",
-  "risk_level": "Serious risk",
-  "danger": "The label of the product does not indicate that the product should be used in combination with sunscreen. Consequently, the user is not protected against UV radiation, increasing the risk of sunburns or skin cancer. The product does not comply with the Cosmetic Products Regulation.",
-  "measures": [
-   "Recall of the product from end users",
-   "Withdrawal of the product from the market"
-  ],
-  "country": "Spain",
-  "origin": "Spain",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B09739DQXL"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: ‎B09739DQXL)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091990",
-  "case": "A12/03187/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091990",
-  "category": "Jewellery",
-  "product": "Ring set",
-  "brand": "SIXDUTON",
-  "name": "3/5PCS Vintage Knuckle Ringe Gold Set, Trendy Stapelring Vintage Boho Minimalistischer Ring",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: up to 91% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0CRKCHHPV"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B0CRKCHHPV)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091988",
-  "case": "A12/03189/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091988",
-  "category": "Jewellery",
-  "product": "Bracelet",
-  "brand": "CAINCAY",
-  "name": "Freundschaftsarmband mit Schmetterling Armband, 2 Stück Farbe Freundschaftsarmband Damen Bes",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: 87% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0BS695YYN"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B0BS695YYN)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091986",
-  "case": "A12/03185/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091986",
-  "category": "Jewellery",
-  "product": "Brooches set",
-  "brand": "Adramata",
-  "name": "8 Pcs Brosche für Damen Kristall Brosche Abzeichen Strass Tier Broschen für Kleidung Hemden",
-  "model": "1226309 01-12 6-C05C205 920071 v8pcs 393",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product contains an excessive concentration of cadmium and lead (measured value up to 40% and 68% by weight; respectively). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer.Lead is harmful to human health, accumulates in the body, can cause developmental neurotoxicity and may affect breast-fed or unborn children. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0BMXFQ75D"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN B0BMXFQ75D)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091981",
-  "case": "A12/03188/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091981",
-  "category": "Jewellery",
-  "product": "Necklace",
-  "brand": "",
-  "name": "southbankstore Halskette mit Totenkopf-Anhänger, gebrochen, beschädigt, für Männer und Frauen, Zin",
-  "model": "102711522",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: 90% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "Unknown",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B09SCVBC4G"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B09SCVBC4G)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091980",
-  "case": "INFO/00127/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091980",
-  "category": "Jewellery",
-  "product": "Jewellery set",
-  "brand": "",
-  "name": "Lucktao 3 Stück Planet Perlenkette, Armbänder, Ohrringe, Weiße, Planet Kristall Strass, Saturn Faux",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Other types of alerts",
-  "danger": "The product has an excessive concentration of cadmium (measured value: 84% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0C742JLRC"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B0C742JLRC)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091979",
-  "case": "A12/03190/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091979",
-  "category": "Jewellery",
-  "product": "Necklace",
-  "brand": "KELITCH",
-  "name": "KELITCH Kristall Silber Buddha Perlenkette Handgemachte Lange Quaste Anhänger Halsketten Y-form Boho",
-  "model": "AMN0211L",
-  "barcodes": [
-   "845283216997"
-  ],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (87% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "Unknown",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0CPXMSHV5"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN B0CPXMSHV5)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091971",
-  "case": "A12/03174/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091971",
-  "category": "Jewellery",
-  "product": "Brooches set",
-  "brand": "PH PandaHall",
-  "name": "8 Stile Vintage Blumenbroschen Kristall Strass Broschen Antikes Goldenes Legierungsabzeich",
-  "model": "JEWB-PH0001-24",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: up to 88 % by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product also has an excessive concentration of lead (measured value: 70 % by weight). Lead is harmful to human health, accumulates in the body, can cause developmental neurotoxicity and may affect breast-fed or unborn children. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0C7Z8NF92"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B0C7Z8NF92)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10091969",
-  "case": "A12/03176/24",
-  "date": "2024-11-14",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091969",
-  "category": "Jewellery",
-  "product": "Jewellery set",
-  "brand": "ORAZIO",
-  "name": "4pcs Halloween Schmuck Set Thanksgiving Kürbis Ring Halskette Ohrringe für Frauen Strass Hak",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Chemical",
-  "risk_level": "Serious risk",
-  "danger": "The product has an excessive concentration of cadmium (measured value: 40 % by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
-  "measures": [
-   "Removal of this product listing by the online marketplace"
-  ],
-  "country": "Germany",
-  "origin": "People's Republic of China",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B0BBRKZTST"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B0BBRKZTST)",
-    "source": "description"
-   }
-  ],
-  "has_pictures": true
- },
- {
-  "id": "10092053",
-  "case": "A12/03169/24",
-  "date": "2024-11-13",
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092053",
-  "category": "Toys",
-  "product": "Ribbon toy",
-  "brand": "",
-  "name": "VEYLIN Sensory Ribbons for Babies, 2 Pack Rainbow",
-  "model": "",
-  "barcodes": [],
-  "risk_type": "Choking",
-  "risk_level": "Serious risk",
-  "danger": "The wooden part of the product has a protruding part that can get stuck in the mouth of a small child, causing choking. The product does not comply with the requirements of the Toy Safety Directive, nor with the European standard EN 71-1.",
-  "measures": [
-   "Recall of the product from end users"
-  ],
-  "country": "Denmark",
-  "origin": "Unknown",
-  "listings": [
-   {
-    "platform": "Amazon",
-    "listing_ids": [
-     "B09NKQ8J1X"
-    ],
-    "shop": null,
-    "raw": "Amazon (ASIN: B09NKQ8J1X)",
     "source": "description"
    }
   ],
