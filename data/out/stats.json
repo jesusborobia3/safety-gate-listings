@@ -1,63 +1,63 @@
 {
- "alerts_total": 8845,
- "alerts_with_listing": 2578,
- "alerts_with_listing_id": 998,
- "alerts_with_ean": 5103,
- "date_from": "2024-11-20",
- "date_to": "2026-12-04",
+ "alerts_total": 8835,
+ "alerts_with_listing": 2636,
+ "alerts_with_listing_id": 1019,
+ "alerts_with_ean": 5073,
+ "date_from": "2024-11-27",
+ "date_to": "2026-12-11",
  "platforms": [
   {
    "platform": "Other",
-   "alerts": 877,
+   "alerts": 902,
    "with_id": 17,
-   "serious": 811,
-   "removed": 136,
+   "serious": 834,
+   "removed": 137,
    "top_categories": [
     [
      "Electrical appliances and equipment",
-     168
+     173
     ],
     [
      "Toys",
-     137
+     140
     ],
     [
      "Cosmetics",
-     94
+     95
     ]
    ]
   },
   {
    "platform": "Amazon",
-   "alerts": 846,
-   "with_id": 476,
-   "serious": 807,
-   "removed": 518,
+   "alerts": 854,
+   "with_id": 481,
+   "serious": 816,
+   "removed": 522,
    "top_categories": [
     [
      "Toys",
-     282
+     285
     ],
     [
      "Electrical appliances and equipment",
-     199
+     200
     ],
     [
      "Protective equipment",
-     50
+     51
     ]
    ]
   },
   {
    "platform": "AliExpress",
-   "alerts": 285,
-   "with_id": 185,
-   "serious": 281,
-   "removed": 223,
+   "alerts": 293,
+   "with_id": 192,
+   "serious": 289,
+   "removed": 229,
    "top_categories": [
     [
      "Toys",
-     83
+     89
     ],
     [
      "Electrical appliances and equipment",
@@ -71,10 +71,10 @@
   },
   {
    "platform": "Shein",
-   "alerts": 201,
-   "with_id": 110,
-   "serious": 198,
-   "removed": 121,
+   "alerts": 205,
+   "with_id": 114,
+   "serious": 202,
+   "removed": 122,
    "top_categories": [
     [
      "Toys",
@@ -92,18 +92,18 @@
   },
   {
    "platform": "eBay",
-   "alerts": 166,
-   "with_id": 78,
-   "serious": 161,
-   "removed": 124,
+   "alerts": 170,
+   "with_id": 82,
+   "serious": 165,
+   "removed": 126,
    "top_categories": [
     [
      "Toys",
-     52
+     53
     ],
     [
      "Electrical appliances and equipment",
-     45
+     46
     ],
     [
      "Childcare articles and children's equipment",
@@ -134,10 +134,10 @@
   },
   {
    "platform": "Wish",
-   "alerts": 67,
+   "alerts": 66,
    "with_id": 32,
-   "serious": 65,
-   "removed": 47,
+   "serious": 64,
+   "removed": 46,
    "top_categories": [
     [
      "Electrical appliances and equipment",
@@ -145,7 +145,7 @@
     ],
     [
      "Toys",
-     16
+     14
     ],
     [
      "Jewellery",
@@ -218,9 +218,9 @@
   },
   {
    "platform": "Fyndiq",
-   "alerts": 19,
+   "alerts": 20,
    "with_id": 0,
-   "serious": 19,
+   "serious": 20,
    "removed": 1,
    "top_categories": [
     [
@@ -228,11 +228,11 @@
      6
     ],
     [
-     "Toys",
+     "Electrical appliances and equipment",
      4
     ],
     [
-     "Clothing, textiles and fashion items",
+     "Toys",
      4
     ]
    ]
@@ -259,31 +259,10 @@
    ]
   },
   {
-   "platform": "Kaufland",
-   "alerts": 17,
-   "with_id": 1,
-   "serious": 17,
-   "removed": 9,
-   "top_categories": [
-    [
-     "Machinery",
-     7
-    ],
-    [
-     "Hobby/sports equipment",
-     3
-    ],
-    [
-     "Toys",
-     2
-    ]
-   ]
-  },
-  {
    "platform": "Etsy",
-   "alerts": 17,
+   "alerts": 18,
    "with_id": 2,
-   "serious": 17,
+   "serious": 18,
    "removed": 13,
    "top_categories": [
     [
@@ -291,12 +270,33 @@
      10
     ],
     [
-     "Jewellery",
+     "Toys",
      2
     ],
     [
-     "Clothing, textiles and fashion items",
+     "Jewellery",
      2
+    ]
+   ]
+  },
+  {
+   "platform": "Kaufland",
+   "alerts": 18,
+   "with_id": 1,
+   "serious": 18,
+   "removed": 10,
+   "top_categories": [
+    [
+     "Machinery",
+     7
+    ],
+    [
+     "Childcare articles and children's equipment",
+     3
+    ],
+    [
+     "Hobby/sports equipment",
+     3
     ]
    ]
   },
@@ -322,6 +322,27 @@
    ]
   },
   {
+   "platform": "Cdiscount",
+   "alerts": 15,
+   "with_id": 3,
+   "serious": 12,
+   "removed": 11,
+   "top_categories": [
+    [
+     "Toys",
+     8
+    ],
+    [
+     "Electrical appliances and equipment",
+     3
+    ],
+    [
+     "Cosmetics",
+     2
+    ]
+   ]
+  },
+  {
    "platform": "Zalando",
    "alerts": 12,
    "with_id": 0,
@@ -334,27 +355,6 @@
     ],
     [
      "Cosmetics",
-     2
-    ]
-   ]
-  },
-  {
-   "platform": "Cdiscount",
-   "alerts": 12,
-   "with_id": 3,
-   "serious": 9,
-   "removed": 8,
-   "top_categories": [
-    [
-     "Toys",
-     6
-    ],
-    [
-     "Cosmetics",
-     2
-    ],
-    [
-     "Electrical appliances and equipment",
      2
     ]
    ]
@@ -466,21 +466,42 @@
   },
   {
    "platform": "Fnac",
-   "alerts": 6,
+   "alerts": 8,
    "with_id": 3,
-   "serious": 5,
-   "removed": 5,
+   "serious": 7,
+   "removed": 7,
    "top_categories": [
     [
      "Toys",
-     3
+     4
     ],
     [
      "Electrical appliances and equipment",
-     1
+     2
     ],
     [
      "Machinery",
+     1
+    ]
+   ]
+  },
+  {
+   "platform": "Joom",
+   "alerts": 6,
+   "with_id": 2,
+   "serious": 6,
+   "removed": 3,
+   "top_categories": [
+    [
+     "Toys",
+     2
+    ],
+    [
+     "Childcare articles and children's equipment",
+     2
+    ],
+    [
+     "Hobby/sports equipment",
      1
     ]
    ]
@@ -587,27 +608,6 @@
    ]
   },
   {
-   "platform": "Joom",
-   "alerts": 4,
-   "with_id": 2,
-   "serious": 4,
-   "removed": 1,
-   "top_categories": [
-    [
-     "Childcare articles and children's equipment",
-     2
-    ],
-    [
-     "Clothing, textiles and fashion items",
-     1
-    ],
-    [
-     "Toys",
-     1
-    ]
-   ]
-  },
-  {
    "platform": "eMAG",
    "alerts": 3,
    "with_id": 0,
@@ -702,7 +702,7 @@
    "2026-12"
   ],
   "total": [
-   13,
+   4,
    50,
    94,
    79,
@@ -726,12 +726,12 @@
    102,
    146,
    165,
-   190,
-   20
+   189,
+   88
   ],
   "series": {
    "Amazon": [
-    9,
+    3,
     10,
     18,
     25,
@@ -756,10 +756,10 @@
     45,
     49,
     71,
-    4
+    18
    ],
    "AliExpress": [
-    2,
+    0,
     1,
     6,
     1,
@@ -784,7 +784,7 @@
     19,
     22,
     29,
-    2
+    12
    ],
    "Shein": [
     0,
@@ -811,11 +811,11 @@
     7,
     18,
     12,
-    17,
-    2
+    16,
+    7
    ],
    "eBay": [
-    3,
+    1,
     3,
     2,
     0,
@@ -840,7 +840,7 @@
     8,
     4,
     13,
-    2
+    8
    ],
    "Temu": [
     0,
@@ -871,7 +871,7 @@
     1
    ],
    "Wish": [
-    2,
+    0,
     4,
     1,
     3,
@@ -896,7 +896,7 @@
     7,
     12,
     6,
-    0
+    1
    ],
    "Other marketplaces": [
     0,
@@ -924,7 +924,7 @@
     21,
     17,
     29,
-    5
+    15
    ],
    "Own web shops": [
     0,
@@ -952,9 +952,9 @@
     37,
     50,
     46,
-    4
+    29
    ]
   }
  },
- "from_description": 1743
+ "from_description": 1734
 }
