@@ -56,7 +56,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/out site/data
+          git add -A data/out site  # all of it: unstaged changes stop the rebase below
           git diff --cached --quiet || git commit -m "Data: weekly update $(date -u +%Y-%m-%d)"
           # Other pushes may land while this job runs: rebase (the fresh data wins) and retry.
           ok=0
