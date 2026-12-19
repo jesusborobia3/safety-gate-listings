@@ -1,6 +1,7 @@
 """Genera la web estática en `site/`: buscador (index.html) y ranking."""
 from __future__ import annotations
 
+import csv
 import html
 import json
 import pathlib
@@ -80,6 +81,38 @@ def site_data(alerts: list[dict], date_from=None, date_to=None) -> dict:
     }
 
 
+CSV_COLUMNS = (
+    "alert_id", "date", "category", "product", "brand", "name", "model",
+    "risk_type", "risk_level", "country", "platform", "listing_ids", "shop",
+    "official_url",
+)
+
+
+def _csv_cell(value: str | None) -> str:
+    """Keep spreadsheet imports from interpreting source text as formulas."""
+    if value is None:
+        return ""
+    if value.startswith(("\t", "\r", "\n")) or value.lstrip().startswith(("=", "+", "-", "@")):
+        return "'" + value
+    return value
+
+
+def write_alerts_csv(data: dict, path: pathlib.Path) -> None:
+    """Export one row per listing in the browser's search data."""
+    with path.open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(CSV_COLUMNS)
+        for alert_id, alert in data["alerts"].items():
+            for listing in alert["l"]:
+                row = (
+                    alert_id, alert["d"], alert["c"], alert["pr"], alert["b"],
+                    alert["n"], alert["m"], alert["r"], alert["rl"], alert["co"],
+                    listing["p"], "; ".join(listing["ids"]), listing["shop"],
+                    alert.get("u", ALERT_URL + alert_id),
+                )
+                writer.writerow(map(_csv_cell, row))
+
+
 def _pct(a: int, b: int) -> str:
     return f"{100 * a / b:.0f} %" if b else "–"
 
@@ -152,6 +185,7 @@ def render(alerts: list[dict], stats: dict, site_dir: pathlib.Path) -> None:
     data = site_data(alerts, stats["date_from"], stats["date_to"])
     (site_dir / "data" / "search.json").write_text(
         json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    write_alerts_csv(data, site_dir / "data" / "alerts.csv")
     for f in ("search.js", "style.css"):
         shutil.copy(ASSETS / f, site_dir / f)
     subs = {
