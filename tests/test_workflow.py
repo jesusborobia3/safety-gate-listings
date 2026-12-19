@@ -19,7 +19,7 @@ class WorkflowTest(unittest.TestCase):
         self.assertIn("restore-keys: raw-", self.text)
         self.assertIn("data/raw/", (ROOT / ".gitignore").read_text())
         self.assertNotIn("git add data/raw", self.text)
-        self.assertIn("git add data/out site/data", self.text)
+        self.assertIn("git add -A data/out site ", self.text)
 
     def test_tests_run_before_download(self):
         self.assertLess(self.text.index("unittest discover"), self.text.index("python run.py"))
