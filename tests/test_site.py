@@ -1,3 +1,4 @@
+import csv
 import json
 import pathlib
 import shutil
@@ -6,7 +7,7 @@ import tempfile
 import unittest
 
 from sgl.build import build
-from sgl.site import gtin14, ranking_rows, site_data
+from sgl.site import ALERT_URL, gtin14, ranking_rows, site_data, write_alerts_csv
 
 FIX = pathlib.Path(__file__).parent / "fixtures"
 ROOT = pathlib.Path(__file__).parent.parent
@@ -41,6 +42,34 @@ class TestSiteData(unittest.TestCase):
         d = site_data([alert(barcodes=["96385074"])])
         self.assertIn("00000096385074", d["keys"])
 
+    def test_csv_matches_search_listings(self):
+        a = alert(url=ALERT_URL + "1", name='Étoile, "bleue"', model="-blue", listings=[
+            {"platform": "Amazon", "listing_ids": ["B01", "B02"], "shop": None},
+            {"platform": "Other", "listing_ids": [], "shop": "example.org"},
+            {"platform": ")", "listing_ids": [], "shop": None},
+        ])
+        b = alert(id=None, case="C2", url="https://example.org/alert", listings=[
+            {"platform": "Etsy", "listing_ids": ["0001"], "shop": None},
+        ])
+        c = alert(id="3", listings=[])
+        data = site_data([a, b, c])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = pathlib.Path(tmp) / "alerts.csv"
+            write_alerts_csv(data, path)
+            with path.open(newline="", encoding="utf-8") as stream:
+                rows = list(csv.DictReader(stream))
+
+        self.assertEqual([(r["alert_id"], r["platform"]) for r in rows],
+                         [("1", "Amazon"), ("1", "Other"), ("C2", "Etsy")])
+        self.assertEqual(rows[0]["name"], 'Étoile, "bleue"')
+        self.assertEqual(rows[0]["model"], "'-blue")
+        self.assertEqual(rows[0]["listing_ids"], "B01; B02")
+        self.assertEqual(rows[0]["shop"], "")
+        self.assertEqual(rows[1]["shop"], "example.org")
+        self.assertEqual(rows[0]["official_url"], ALERT_URL + "1")
+        self.assertEqual(rows[2]["official_url"], "https://example.org/alert")
+
+
     def test_ranking_escapes_and_labels_own_shops(self):
         stats = {"platforms": [
             {"platform": "Other", "alerts": 2, "with_id": 0, "serious": 2, "removed": 1,
@@ -56,7 +85,8 @@ class TestRender(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             tmp = pathlib.Path(tmp)
             build([FIX / "report.xml"], tmp / "out", tmp / "site")
-            for f in ("index.html", "ranking.html", "search.js", "style.css", "data/search.json"):
+            for f in ("index.html", "ranking.html", "search.js", "style.css", "data/search.json",
+                      "data/alerts.csv"):
                 self.assertTrue((tmp / "site" / f).exists(), f)
             for page in ("index.html", "ranking.html"):
                 text = (tmp / "site" / page).read_text()
@@ -64,6 +94,13 @@ class TestRender(unittest.TestCase):
                 self.assertIn("CC BY 4.0", text)
             data = json.loads((tmp / "site" / "data" / "search.json").read_text())
             self.assertTrue(data["alerts"])
+            ranking = (tmp / "site" / "ranking.html").read_text()
+            self.assertIn('href="data/alerts.csv" download', ranking)
+            with (tmp / "site" / "data" / "alerts.csv").open(newline="", encoding="utf-8") as stream:
+                rows = list(csv.DictReader(stream))
+            expected = [(aid, item["p"]) for aid, rec in data["alerts"].items() for item in rec["l"]]
+            self.assertTrue(expected)
+            self.assertEqual([(r["alert_id"], r["platform"]) for r in rows], expected)
 
 
 @unittest.skipUnless(shutil.which("node"), "node no instalado")
