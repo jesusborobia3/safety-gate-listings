@@ -70,6 +70,18 @@ class TestSiteData(unittest.TestCase):
         self.assertEqual(rows[2]["official_url"], "https://example.org/alert")
 
 
+    def test_category_counts_each_platform_once_per_alert(self):
+        from sgl.site import category_table
+
+        listings = [{"platform": "<A>"}, {"platform": "<A>"}, {"platform": "Other"}]
+        rows = [alert(listings=listings), alert(category="Electrical appliances and equipment",
+                                                listings=listings[:1])]
+        table = category_table(rows)
+        self.assertIn("&lt;A&gt;", table)
+        self.assertIn("Own web shops", table)
+        self.assertIn("<td class=n>1</td><td class=n>1</td><td class=n>0</td>", table)
+        self.assertNotIn("<td class=n>2</td>", table)
+
     def test_ranking_escapes_and_labels_own_shops(self):
         stats = {"platforms": [
             {"platform": "Other", "alerts": 2, "with_id": 0, "serious": 2, "removed": 1,
@@ -96,6 +108,7 @@ class TestRender(unittest.TestCase):
             self.assertTrue(data["alerts"])
             ranking = (tmp / "site" / "ranking.html").read_text()
             self.assertIn('href="data/alerts.csv" download', ranking)
+            self.assertIn('Alerts by category', ranking)
             with (tmp / "site" / "data" / "alerts.csv").open(newline="", encoding="utf-8") as stream:
                 rows = list(csv.DictReader(stream))
             expected = [(aid, item["p"]) for aid, rec in data["alerts"].items() for item in rec["l"]]
