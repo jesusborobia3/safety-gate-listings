@@ -1,6 +1,7 @@
 """Genera la web estática en `site/`: buscador (index.html) y ranking."""
 from __future__ import annotations
 
+from collections import Counter, defaultdict
 import csv
 import html
 import json
@@ -132,6 +133,25 @@ def ranking_rows(stats: dict) -> str:
     return "\n".join(rows)
 
 
+def category_table(alerts: list[dict]) -> str:
+    # top_categories solo incluye las tres categorías principales de cada plataforma.
+    categories = ("Toys", "Electrical appliances and equipment", "Childcare articles and children's equipment")
+    counts = defaultdict(Counter)
+    for alert in alerts:
+        if alert["category"] in categories:
+            for platform in {listing["platform"] for listing in alert["listings"]} - {")"}:
+                counts[platform][alert["category"]] += 1
+
+    head = "".join(f"<th>{html.escape(c)}</th>" for c in categories)
+    rows = []
+    for platform in sorted(counts, key=lambda p: (-sum(counts[p].values()), p)):
+        name = "Own web shops (not a marketplace)" if platform == "Other" else platform
+        cells = "".join(f"<td class=n>{counts[platform][c]}</td>" for c in categories)
+        rows.append(f"<tr><td>{html.escape(name)}</td>{cells}</tr>")
+    return (f"<table><thead><tr><th>Platform</th>{head}</tr></thead>"
+            f"<tbody>{''.join(rows)}</tbody></table>")
+
+
 COLOURS = ["#0b5cad", "#d9480f", "#2b8a3e", "#862e9c", "#c2255c", "#1098ad", "#868e96"]
 
 
@@ -195,6 +215,7 @@ def render(alerts: list[dict], stats: dict, site_dir: pathlib.Path) -> None:
         "{{WITH_LISTING}}": str(stats["alerts_with_listing"]),
         "{{WITH_ID}}": str(stats["alerts_with_listing_id"]),
         "{{WITH_EAN}}": str(stats["alerts_with_ean"]),
+        "{{CATEGORY_TABLE}}": category_table(alerts),
         "{{RANKING_ROWS}}": ranking_rows(stats),
         "{{MONTHLY_SVG}}": monthly_svg(stats.get("monthly") or {"months": [], "series": {}}),
         "{{MONTHLY_TABLE}}": monthly_table(stats["monthly"]) if stats.get("monthly") else "",
