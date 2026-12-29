@@ -57,3 +57,22 @@ test("unknown URL gives no text matches", () => {
   assert.strictEqual(r.mode, "none");
   assert.deepStrictEqual(r.ids, []);
 });
+
+
+// Public URL shapes: Safety Gate alert 10098905 (Kaufland), and actual
+// Fruugo UK and Cdiscount product pages. These assert extraction only,
+// not whether the products are recalled.
+test("Kaufland, Fruugo and Cdiscount listing URLs", () => {
+  assert.deepStrictEqual(S.tokensOf("https://www.kaufland.de/product/533488828/"), ["533488828"]);
+  const fruugo = "https://www.fruugo.co.uk/p-5-p-pyridoxal-5-phosphate-coenzymated-vitamin-bphosphate-coenzymated-vitamin-b-620-mg-60-capsules/p-54525107-110600754";
+  assert.deepStrictEqual(S.tokensOf(fruugo), ["54525107-110600754", "p-54525107-110600754"]);
+  const cdiscount = "https://www.cdiscount.com/maison/lampes/lettre-lumineuse-f-nosheir/f-1170244-aacyx34178.html";
+  assert.deepStrictEqual(S.tokensOf(cdiscount), ["aacyx34178"]);
+  assert.deepStrictEqual(S.tokensOf(cdiscount + "?id=123456789"), ["aacyx34178"]);
+  assert.deepStrictEqual(S.tokensOf("https://www.fruugo.co.uk/?id=123456789"), []);
+  assert.deepStrictEqual(S.tokensOf("https://example.test/product/533488828/"), []);
+
+  // Synthetic index: verify both ID conventions found in the report data.
+  const fixtures = { alerts: data.alerts, keys: { "54525107-110600754": ["1"], "p-54525107-110600754": ["2"], "110600754": ["3"] } };
+  assert.deepStrictEqual(S.search(fixtures, fruugo).ids, ["1", "2"]);
+});

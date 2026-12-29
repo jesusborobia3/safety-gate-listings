@@ -28,7 +28,7 @@ Until May 2026 the `onlineTrader` field came empty and the platform was only nam
 
 The website (`site/`):
 
-- `index.html`: paste a marketplace URL, a listing ID or a barcode. The ID is extracted from the URL in the browser (Amazon, AliExpress, eBay, Temu, Shein, Etsy, Allegro, Bol.com) and looked up in `data/search.json` (all alerts, ~800 KB gzipped; the danger text is cut to 160 characters and the official URL is rebuilt from the alert ID). Barcodes are compared as GTIN-14, so EAN-8, UPC-A and EAN-13 all match. If no ID matches, it falls back to words in brand, name and model.
+- `index.html`: paste a marketplace URL, a listing ID or a barcode. The ID is extracted from the URL in the browser (Amazon, AliExpress, eBay, Temu, Shein, Etsy, Allegro, Bol.com, Kaufland, Fruugo, Cdiscount) and looked up in `data/search.json` (all alerts, ~800 KB gzipped; the danger text is cut to 160 characters and the official URL is rebuilt from the alert ID). Barcodes are compared as GTIN-14, so EAN-8, UPC-A and EAN-13 all match. If no ID matches, it falls back to words in brand, name and model.
 - `ranking.html`: alerts per platform with the share that give a listing ID, serious risk and listing removed, a monthly chart (inline SVG, no JavaScript) and table, plus the method.
 
 No dependencies, Python 3.10+. Node 18+ only for the JS tests.
