@@ -35,6 +35,26 @@
     if (!q) return [];
     var out = [];
     if (isUrl(q)) {
+      // These platforms have distinct listing IDs. Parse the host and path
+      // first so generic slug patterns don't mistake a Fruugo variant ID
+      // (or a query-string number) for a listing ID.
+      var url;
+      try { url = new URL(/^https?:\/\//i.test(q) ? q : "https://" + q); }
+      catch (e) { return []; }
+      var host = url.hostname.toLowerCase(), path = url.pathname, id;
+      if (/(^|\.)kaufland\.[a-z]{2,3}$/.test(host)) {
+        id = path.match(/^\/product\/(\d{6,})\/?$/);
+        return id ? [id[1]] : [];
+      }
+      if (/(^|\.)fruugo\.[a-z]{2,3}(?:\.[a-z]{2})?$/.test(host)) {
+        id = path.match(/\/p-(\d{6,}-\d{6,})\/?$/);
+        // Reports contain both the bare product-variant pair and the p- prefix.
+        return id ? [id[1], "p-" + id[1]] : [];
+      }
+      if (/(^|\.)cdiscount\.com$/.test(host)) {
+        id = path.match(/\/f-\d+-([a-z0-9]{6,})\.html$/i);
+        return id ? [id[1].toLowerCase()] : [];
+      }
       URL_PATTERNS.forEach(function (re) {
         var m = q.match(re);
         if (m) out.push(m[1].toLowerCase());

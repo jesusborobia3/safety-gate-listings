@@ -1,5 +1,65 @@
 [
  {
+  "id": "10120245",
+  "case": "SR/03796/26",
+  "date": "2026-12-28",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120245",
+  "category": "Jewellery",
+  "product": "Necklace",
+  "brand": "Not specified",
+  "name": "",
+  "model": "V48677314",
+  "barcodes": [],
+  "risk_type": "Chemical",
+  "risk_level": "Serious risk",
+  "danger": "The product has an excessive concentration of cadmium (measured value: up to 81.3% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation.",
+  "measures": [
+   "Withdrawal of the product from the market"
+  ],
+  "country": "Sweden",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Other",
+    "listing_ids": [],
+    "shop": "multimarket.se",
+    "raw": "Other(www.multimarket.se)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
+  "id": "10119795",
+  "case": "SR/03898/26",
+  "date": "2026-12-28",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119795",
+  "category": "Toys",
+  "product": "Fancy-dress costume",
+  "brand": "AYBUY",
+  "name": "Wizard Cape",
+  "model": "4321805",
+  "barcodes": [],
+  "risk_type": "Strangulation",
+  "risk_level": "Serious risk",
+  "danger": "The costume has long cords with free ends in the neck area. These cords could become trapped during the child’s various activities, leading to strangulation. The product does not comply with the requirements of the Toy Safety Directive nor with the European standards EN 71-1 and EN 14682.",
+  "measures": [
+   "Recall of the product from end users"
+  ],
+  "country": "Germany",
+  "origin": "People's Republic of China",
+  "listings": [
+   {
+    "platform": "Amazon",
+    "listing_ids": [
+     "B0DFM5N8QQ"
+    ],
+    "shop": null,
+    "raw": "Amazon(B0DFM5N8QQ)"
+   }
+  ],
+  "has_pictures": true
+ },
+ {
   "id": "10120480",
   "case": "SR/03956/26",
   "date": "2026-12-22",

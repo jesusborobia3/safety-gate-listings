@@ -1,16 +1,16 @@
 {
- "alerts_total": 8841,
- "alerts_with_listing": 2785,
- "alerts_with_listing_id": 1059,
- "alerts_with_ean": 4951,
+ "alerts_total": 8846,
+ "alerts_with_listing": 2787,
+ "alerts_with_listing_id": 1060,
+ "alerts_with_ean": 4952,
  "date_from": "2024-12-11",
- "date_to": "2026-12-23",
+ "date_to": "2026-12-28",
  "platforms": [
   {
    "platform": "Other",
-   "alerts": 973,
+   "alerts": 974,
    "with_id": 17,
-   "serious": 903,
+   "serious": 904,
    "removed": 141,
    "top_categories": [
     [
@@ -29,14 +29,14 @@
   },
   {
    "platform": "Amazon",
-   "alerts": 873,
-   "with_id": 496,
-   "serious": 835,
+   "alerts": 874,
+   "with_id": 497,
+   "serious": 836,
    "removed": 528,
    "top_categories": [
     [
      "Toys",
-     288
+     289
     ],
     [
      "Electrical appliances and equipment",
@@ -725,7 +725,7 @@
    146,
    165,
    189,
-   256
+   258
   ],
   "series": {
    "Amazon": [
@@ -753,7 +753,7 @@
     45,
     49,
     71,
-    44
+    45
    ],
    "AliExpress": [
     1,
@@ -942,7 +942,7 @@
     37,
     50,
     46,
-    106
+    107
    ]
   }
  },

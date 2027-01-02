@@ -1,4 +1,6 @@
 alert_id,date,category,product,brand,name,model,risk_type,risk_level,country,platform,listing_ids,shop,official_url
+10120245,2026-12-28,Jewellery,Necklace,Not specified,,V48677314,Chemical,Serious risk,Sweden,Other,,multimarket.se,https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120245
+10119795,2026-12-28,Toys,Fancy-dress costume,AYBUY,Wizard Cape,4321805,Strangulation,Serious risk,Germany,Amazon,B0DFM5N8QQ,,https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119795
 10120480,2026-12-22,Electrical appliances and equipment,Reflective vest,JAPCELL,Reflective vest with LED lights,100048144,"Chemical, Environment",Serious risk,Sweden,Other,,batterionline.se,https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120480
 10120478,2026-12-22,Toys,Smart watch,UNICO,2G children smart watch,SW2794,Environment,Serious risk,Sweden,Other,,prylify.se,https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120478
 10120477,2026-12-22,Electrical appliances and equipment,Toilet LED lamp,,Lightbowl 8 colors in one device,15546,Environment,Serious risk,Sweden,Other,,prylify.se,https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120477
